@@ -1,0 +1,401 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>館内マップ・アクセス</title>
+
+<!-- CSS -->
+<link href="../css/reset.css" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+
+<!--使用フォント-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+<!--jQuery本体-->
+<script src="../js/jquery-1.11.2.min.js"></script>
+
+<!-- drawer.js -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/drawer/3.1.0/css/drawer.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/iScroll/5.1.3/iscroll.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/drawer/3.1.0/js/drawer.min.js"></script>
+
+<!--ready関数-->
+<script>
+$(document).ready(function() {
+    $('.drawer').drawer();
+});
+</script>
+
+<!--aタグゆっくり移動-->
+<script>
+$(function(){
+    $('a[href^="#"]').click(function(){
+      var speed = 500;
+      var href= $(this).attr("href");
+      var target = $(href == "#" || href == "" ? 'html' : href);
+      var position = target.offset().top;
+      $("html, body").animate({scrollTop:position}, speed, "swing");
+      return false;
+    });
+  });
+</script>
+
+</head>
+
+<body>
+    <div class="kasou_access">
+
+    <header>
+        <div>
+            <div class="big-box">
+                <div class="header-contents">
+                    <div class="logo">
+                        <a href="../index.html"><img src="../img/top_logo.png" alt="ロゴ"></a>
+                    </div>
+                    <nav class="header-btn disappear">
+                        <ul>
+                            <li><a href="../room/index.html"><p>お部屋</p></a></li>
+                            <li><a href="../onsen/index.html"><p>温泉</p></a></li>
+                            <li><a href="../meal/index.html"><p>お食事</p></a></li>
+                            <li><a href="../playground/index.html"><p>遊び</p></a></li>
+                            <li><a href="../access_map/index.html"><p>館内マップ</p></a></li>
+                        </ul>
+                    </nav>
+                    <!-- ハンバーガーメニュー -->
+                    <div class="appear">
+                        <body class="drawer drawer--right">
+                            <header role="banner">
+                                <button type="button" class="drawer-toggle drawer-hamburger">
+                                    <span class="sr-only">toggle navigation</span>
+                                    <span class="drawer-hamburger-icon"></span>
+                                </button>
+                                <nav class="drawer-nav" role="navigation">
+                                    <ul class="drawer-menu">
+                                        <li><a class="drawer-menu-item" href="../room/index.html">お部屋</a></li>
+                                        <li><a class="drawer-menu-item" href="../onsen/index.html">温泉</a></li>
+                                        <li><a class="drawer-menu-item" href="../meal/index.html">お食事</a></li>
+                                        <li><a class="drawer-menu-item" href="../playground/index.html">遊び</a></li>
+                                        <li><a class="drawer-menu-item" href="../access_map/index.html">館内マップ</a></li>
+                                        <li><a class="drawer-menu-item" href="https://www.instagram.com/"><img src="../img/sns1.png" alt="インスタ"></a></li>
+                                        <li><a class="drawer-menu-item" href="https://www.facebook.com/?locale=ja_JP/"><img src="../img/sns2.png" alt="フェイスブック"></a></li>
+                                    </ul>
+                                </nav>
+                            </header>
+                        </body>
+                    </div>
+                </div>
+            </div>
+            <div class="btn-reservation-fixed"><a class="btn-reservation" href="../reservation/index.html"><img class="btn-reservation-img" src="../img/top_button.png" alt="予約ボタン"></a></div>
+        </div>     
+    </header>
+    <main>
+        <div class="big-box">
+            <div class="yh1">
+                <p class="pp0">map&access</p>
+                <h2 class="pp1">館内マップ・アクセス</h2>
+            </div>
+            <div class="map-box">
+                <h3>館内マップ</h3>
+                <div class="map-illust"><img src="../img/map_illust.png" alt="館内マップのイラスト"></div>
+            </div>
+            <div class="access-box">
+                <h3>アクセス</h3>
+                <div class="google-map"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13344.035912775333!2d131.35794865294395!3d33.26625726835821!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3546ae7d9e05b46b%3A0x8e77ad60f3cd87e6!2z6YeR6bGX5rmW!5e0!3m2!1sja!2sjp!4v1760109257327!5m2!1sja!2sjp" width="678" height="565" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+                <div class="address text-center">〒879-5102<br>大分県由布市湯布院町川上1</div>
+                <div class="vehicle">
+                    <div class="vehicle-btn">
+                        <a href="#link-car">
+                            <div class="vehicle-jumpbtn">
+                                <p class="text">お車でお越しの場合</p>
+                                <img src="../img/map_arrow.png" alt="下矢印">
+                            </div>
+                        </a>
+                        <a href="#link-train">
+                            <div class="vehicle-jumpbtn">
+                                <p class="text">電車でお越しの場合</p>
+                                <img src="../img/map_arrow.png" alt="下矢印">
+                            </div>
+                        </a>
+                        <a href="#link-shuttlebus">
+                            <div class="vehicle-jumpbtn">
+                                <p class="text">無料シャトルバスのご案内</p>
+                                <img src="../img/map_arrow.png" alt="下矢印">
+                            </div>
+                        </a>
+                    </div>
+                    <div class="time-required">
+                        <div class="car-time-required grid">
+                            <a id="link-car"><h4>お車でお越しの場合</h4></a>
+                            <p class="text">※無料駐車場をご用意しております（200台収容可）</p>
+                            <div class="car-oita">
+                                <div class="from text">●大分駅方面より</div>
+                                <div class="p-access__root flex">
+                                    <p class="p-access__place">大分駅</p>
+                                    <div class="p-access__box">
+                                        <div class="p-access__right left"></div>
+                                        <p class="p-access__time">10分<br>国道10号・210号線</p>
+                                    </div>
+                                    <p class="p-access__place">大分<span class="eng">IC</span></p>
+                                    <div class="p-access__box">
+                                        <div class="p-access__right"></div>
+                                        <p class="p-access__time">40分<br>大分自動車道</p>
+                                    </div>
+                                    <p class="p-access__place">湯布院<span class="eng">IC</span></p>
+                                    <div class="p-access__box">
+                                        <div class="p-access__right"></div>
+                                        <p class="p-access__time">10分<br>県道216号線</p>
+                                    </div>
+                                    <p class="p-access__place reverse">到着</p>
+                                </div>
+                            </div>
+                            <div class="car-hakata">
+                                <div class="from text">●博多駅方面より</div>
+                                <div class="p-access__root flex">
+                                    <p class="p-access__place">博多駅</p>
+                                    <div class="p-access__box">
+                                        <div class="p-access__right left"></div>
+                                        <p class="p-access__time">40分<br>九州自動車道</p>
+                                    </div>
+                                    <p class="p-access__place">鳥栖<span class="eng">JCT</span></p>
+                                    <div class="p-access__box">
+                                        <div class="p-access__right"></div>
+                                        <p class="p-access__time">70分<br>大分自動車道</p>
+                                    </div>
+                                    <p class="p-access__place">湯布院<span class="eng">IC</span></p>
+                                    <div class="p-access__box">
+                                        <div class="p-access__right"></div>
+                                        <p class="p-access__time">10分<br>大分自動車道</p>
+                                    </div>
+                                    <p class="p-access__place reverse">到着</p>
+                                </div>
+                            </div>
+                            <a id="link-train"><h4>電車でお越しの場合</h4></a>
+                            <div class="train-oita">
+                                <div class="from text">●大分駅より</div>
+                                <div class="p-access__root flex">
+                                    <p class="p-access__place">大分駅</p>
+                                    <div class="p-access__box">
+                                        <div class="p-access__right left"></div>
+                                        <p class="p-access__time">60分<br>JR久大本線</p>
+                                    </div>
+                                    <p class="p-access__place">湯布院駅</p>
+                                    <div class="p-access__box">
+                                        <div class="p-access__right"></div>
+                                        <p class="p-access__time">10分<br>無料シャトルバス</p>
+                                    </div>
+                                    <p class="p-access__place reverse">到着</p>
+                                </div>
+                            </div>
+                            <div class="train-beppu">
+                                <div class="from text">●別府駅より</div>
+                                <div class="p-access__root flex">
+                                    <p class="p-access__place">別府駅</p>
+                                    <div class="p-access__box">
+                                        <div class="p-access__right left"></div>
+                                        <p class="p-access__time">15分<br>JR日豊本線</p>
+                                    </div>
+                                    <p class="p-access__place">大分駅</p>
+                                    <div class="p-access__box">
+                                        <div class="p-access__right"></div>
+                                        <p class="p-access__time">60分<br>JR久大本線</p>
+                                    </div>
+                                    <p class="p-access__place">湯布院駅</p>
+                                    <div class="p-access__box">
+                                        <div class="p-access__right"></div>
+                                        <p class="p-access__time">10分<br>無料シャトルバス</p>
+                                    </div>
+                                    <p class="p-access__place reverse">到着</p>
+                                </div>
+                            </div>
+                            <div class="train-hakata">
+                                <div class="from text">●博多駅より</div>
+                                <div class="p-access__root flex">
+                                    <p class="p-access__place">博多駅</p>
+                                    <div class="p-access__box">
+                                        <div class="p-access__right left"></div>
+                                        <p class="p-access__time">130分<br>JR特急「ゆふいんの森」「ゆふ」</p>
+                                    </div>
+                                    <p class="p-access__place">湯布院駅</p>
+                                    <div class="p-access__box">
+                                        <div class="p-access__right"></div>
+                                        <p class="p-access__time">10分<br>無料シャトルバス</p>
+                                    </div>
+                                    <p class="p-access__place reverse">到着</p>
+                                </div>
+                            </div>
+                            <a id="link-shuttlebus"><h4>無料シャトルバスのご案内</h4></a>
+                            <p class="text">由布院駅から当施設の送迎バス（無料）を運行しております。<br>交通機関及びお客様の状況により出発・到着が遅れる場合がございますので予めご了承くださいませ。</p>
+                            <div class="timetable">
+                                <p class="timetable-type text">平日</p>
+                                <table class="weekdays">
+                                    <tr>
+                                        <th></th>
+                                        <th>湯遊の郷 発</th>
+                                        <th>由布院駅 発</th>
+                                    </tr>
+                                    <tr>
+                                        <td>7時</td>
+                                        <td>30</td>
+                                        <td></td>
+                                    </tr>
+                                    <tr>
+                                        <td>8時</td>
+                                        <td>00 30</td>
+                                        <td>00 30</td>
+                                    </tr>
+                                    <tr>
+                                        <td>9時</td>
+                                        <td>00 30</td>
+                                        <td>00 30</td>
+                                    </tr>
+                                    <tr>
+                                        <td>10時</td>
+                                        <td>00 30</td>
+                                        <td>00 30</td>
+                                    </tr>
+                                    <tr>
+                                        <td>11時</td>
+                                        <td>00 30</td>
+                                        <td>00 30</td>
+                                    </tr>
+                                    <tr>
+                                        <td>12時</td>
+                                        <td>00 30</td>
+                                        <td>00 30</td>
+                                    </tr>
+                                    <tr>
+                                        <td>13時</td>
+                                        <td>00 30</td>
+                                        <td>00 30</td>
+                                    </tr>
+                                    <tr>
+                                        <td>14時</td>
+                                        <td>00 30</td>
+                                        <td>00 30</td>
+                                    </tr>
+                                    <tr>
+                                        <td>15時</td>
+                                        <td>00 30</td>
+                                        <td>00 30</td>
+                                    </tr>
+                                    <tr>
+                                        <td>16時</td>
+                                        <td>00 30</td>
+                                        <td>00 30</td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div class="timetable timetable-weekdays">
+                                <p class="timetable-type text">土日祝日</p>
+                                <table class="weekdays">
+                                    <tr>
+                                        <th></th>
+                                        <th>湯遊の郷 発</th>
+                                        <th>由布院駅 発</th>
+                                    </tr>
+                                    <tr>
+                                        <td>7時</td>
+                                        <td>30</td>
+                                        <td></td>
+                                    </tr>
+                                    <tr>
+                                        <td>8時</td>
+                                        <td>00 30</td>
+                                        <td>00 30</td>
+                                    </tr>
+                                    <tr>
+                                        <td>9時</td>
+                                        <td>00 20 40</td>
+                                        <td>00 20 40</td>
+                                    </tr>
+                                    <tr>
+                                        <td>10時</td>
+                                        <td>00 20 40</td>
+                                        <td>00 20 40</td>
+                                    </tr>
+                                    <tr>
+                                        <td>11時</td>
+                                        <td>00 20 40</td>
+                                        <td>00 20 40</td>
+                                    </tr>
+                                    <tr>
+                                        <td>12時</td>
+                                        <td>00 20 40</td>
+                                        <td>00 20 40</td>
+                                    </tr>
+                                    <tr>
+                                        <td>13時</td>
+                                        <td>00 30</td>
+                                        <td>00 20 40</td>
+                                    </tr>
+                                    <tr>
+                                        <td>14時</td>
+                                        <td>00 30</td>
+                                        <td>00 20 40</td>
+                                    </tr>
+                                    <tr>
+                                        <td>15時</td>
+                                        <td>00 30</td>
+                                        <td>00 30</td>
+                                    </tr>
+                                    <tr>
+                                        <td>16時</td>
+                                        <td>00 30</td>
+                                        <td>00 30</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section class="footer footer-top">
+        <div class="big-box">
+            <div class="hotel-info">
+                <a href="../index.html"><img src="../img/kasoupage_logo.png" alt="ロゴ"></a>
+                <div class="hotel-address-text"><p class="text text-center">大分県由布市湯布院町川上1</p></div>
+                        <div class="sns">
+                        <a href="https://www.instagram.com/"><div class="sns"><img class="instagram" src="../img/sns1.png" alt="instagram"></div></a>
+                        <a href="https://www.facebook.com/?locale=ja_JP/"><div class="sns"><img class="facebook" src="../img/sns2.png" alt="facebook"></div></a>
+                        </div>
+            </div>
+            <div class="footer-btn">
+                <div class="footer-nav-big">
+                        <div class="navbig1">
+                            <ul>
+                                <li><a href="../room/index.html"><p class="text">お部屋</p></a></li>
+                                <li><a href="../onsen/index.html"><p class="text">温泉</p></a></li> 
+                                <li><a href="../meal/index.html"><p class="text">お食事</p></a></li>
+                            </ul> 
+                        </div>    
+                        <div class="navbig2">
+                            <ul>
+                                <li><a href="../playground/index.html"><p class="text">遊び</p></a></li>  
+                                <li><a href="../access_map/index.html"><p class="text">館内マップ</p></a></li>
+                                </ul>
+                        </div>      
+                </div>
+                <div class="footer-nav-small">
+                    <ul style="list-style: none">
+                        <li><a href="../contact/index.html"><p class="text">お問い合わせ</p></a></li>
+                        <li><a href="../access_map/index.html"><p class="text">アクセス</p></a></li>
+                        <li><a href="../privacypolicy/index.html"><p class="text">プライバシーポリシー</p></a></li>     
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <p class="text text-center">©2025湯遊の郷</p>
+    </section>
+
+
+</div>    
+
+</body>
+
+</html>

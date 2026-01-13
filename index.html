@@ -1,0 +1,313 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>湯遊の郷</title>
+
+<!-- CSS -->
+<link href="css/reset.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+
+<!--使用フォント-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+<!--jQuery本体-->
+<script src="js/jquery-1.11.2.min.js"></script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/drawer/3.1.0/css/drawer.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/iScroll/5.1.3/iscroll.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/drawer/3.1.0/js/drawer.min.js"></script>
+
+<!--ready関数-->
+<script>
+$(document).ready(function() {
+    $('.drawer').drawer();
+});
+</script>
+
+<script>
+$(window).scroll(function (){
+	$('.fadein').each(function(){
+		var elemPos = $(this).offset().top,
+		scroll = $(window).scrollTop(),
+		windowHeight = $(window).height();
+
+			if (scroll > elemPos - windowHeight + 150){
+				$(this).addClass('scrollin');
+			}
+	});
+});
+</script>
+
+<!-- お知らせカルーセル -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const container = document.querySelector('.carousel-3d__container');
+        const slides = document.querySelectorAll('.carousel-3d__slide');
+        let current = 0;
+        const total = slides.length;
+    
+        function rotateCarousel() {
+        const angle = 360 / total;
+        container.style.transform = `rotateY(${-current * angle}deg)`;
+        }
+    
+        setInterval(() => {
+        current = (current + 1) % total;
+        rotateCarousel();
+        }, 6000);
+    });
+    </script>
+
+</head>
+
+
+<body>
+
+    <header>
+        <div class="bg-first-view">
+            <div class="big-box">
+                <div class="header-contents">
+                    <div class="logo">
+                        <a href="index.html"><img src="img/top_logo.png" alt="ロゴ"></a>
+                    </div>
+                    <nav class="header-btn disappear">
+                        <ul>
+                            <li><a href="room/index.html"><p>お部屋</p></a></li>
+                            <li><a href="onsen/index.html"><p>温泉</p></a></li>
+                            <li><a href="meal/index.html"><p>お食事</p></a></li>
+                            <li><a href="playground/index.html"><p>遊び</p></a></li>
+                            <li><a href="access_map/index.html"><p>館内マップ</p></a></li>
+                        </ul>
+                    </nav>
+                    <!-- ハンバーガーメニュー -->
+                    <div class="appear">
+                        <body class="drawer drawer--right">
+                            <header role="banner">
+                                <button type="button" class="drawer-toggle drawer-hamburger">
+                                    <span class="sr-only">toggle navigation</span>
+                                    <span class="drawer-hamburger-icon"></span>
+                                </button>
+                                <nav class="drawer-nav" role="navigation">
+                                    <ul class="drawer-menu">
+                                        <li><a class="drawer-menu-item" href="room/index.html">お部屋</a></li>
+                                        <li><a class="drawer-menu-item" href="onsen/index.html">温泉</a></li>
+                                        <li><a class="drawer-menu-item" href="meal/index.html">お食事</a></li>
+                                        <li><a class="drawer-menu-item" href="playground/index.html">遊び</a></li>
+                                        <li><a class="drawer-menu-item" href="access_map/index.html">館内マップ</a></li>
+                                        <li><a class="drawer-menu-item" href="https://www.instagram.com/"><img src="img/sns1.png" alt="インスタ"></a></li>
+                                        <li><a class="drawer-menu-item" href="https://www.facebook.com/?locale=ja_JP/"><img src="img/sns2.png" alt="フェイスブック"></a></li>
+                                    </ul>
+                                </nav>
+                            </header>
+                        </body>
+                    </div>
+                </div>
+            </div>
+            
+            <section class="first-view">
+                <!-- max-width:1200pxとmargin:0 auto;かける--> 
+                <div class="big-box">
+                    <div class="catchphrase fadein">
+                        <div class="shadow"><h1>大切な人と</h1></div>
+                        <div class="shadow"><h1>かけがえのない時を</h1></div>
+                    </div>    
+                    <div class="btn-reservation-fixed"><a class="btn-reservation" href="reservation/index.html"><img class="btn-reservation-img" src="img/top_button.png" alt="予約ボタン"></a></div>
+                </div> 
+            </section>
+        </div>
+    </header>
+
+
+    
+    <main>
+        
+
+        <section class="aboutus">
+            <div class="bg-aboutus">
+                <!-- max-width:1200pxとmargin:0 auto;かける-->
+                <div class="big-box">
+                    <h2><span class="text-pink">宿</span>について</h2>
+                    <div class="text">
+                        <p class="text-center">湯遊の郷は、湯布院の自然を楽しみながら大切な方とゆったりと過ごしていただけるお宿です。<br><br>ー温泉に、食事に、遊びに。<br>心ゆくまでおくつろぎくださいませ。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="onsen">
+            <div class="bg-onsen"></div>
+            <div class="bg-onsen-orange">
+                <!-- max-width:1200pxとmargin:0 auto;かける-->
+                <div class="big-box">
+                    <div class="small-box">
+                        <div class="text-part">
+                            <div class="title-middle"><h2>温泉</h2>
+                                <div class="text">
+                                    <p class="text-center">透き通るような青い海と列島の風景美を楽しむことができます。日没に、一刻一刻移り変わる風景美は、見る者の心を奪って離しません。<br>朝のお風呂も格別。列島からゆっくりと顔を出す太陽を見つめながらスペシャルな朝を迎えましょう。</p>
+                                    <a href="onsen/index.html">
+                                        <div class="more-btn">
+                                            <p class="text">詳しく見る</p>
+                                            <img class="arrow-right" src="img/button1.png" alt="右矢印">
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div> 
+                        <div class="oval-image">
+                            <img src="img/onsen_top_1.png" alt="温泉に入る女性">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="meal">
+            <div class="bg-meal"></div>
+            <div class="bg-meal-orange">
+                <!-- max-width:1200pxとmargin:0 auto;かける-->
+                <div class="big-box">
+                    <div class="small-box">
+                        <div class="text-part">
+                            <div class="title-middle"><h2>お食事</h2>
+                                <div class="text">
+                                    <p class="text-center">豊かな潮の恵みを心ゆくまで楽しみましょう。旬を彩る海鮮は新鮮で、専属のシェフが一品一品真心をこめて調理させて頂きます。<br>舌鼓を打つこと間違いなし。</p>
+                                    <a href="meal/index.html">
+                                        <div class="more-btn">
+                                            <p class="text">詳しく見る</p>
+                                            <img class="arrow-right" src="img/button1.png" alt="右矢印">
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div> 
+                        <div class="oval-image">
+                            <img src="img/oshokuji1.png" alt="食事をする家族">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="playground">
+            <div class="bg-playground"></div>
+            <div class="bg-playground-orange">
+            <!-- max-width:1200pxとmargin:0 auto;かける-->
+                <div class="big-box">
+                    <div class="small-box">
+                        <div class="text-part">
+                            <div class="title-middle"><h2>遊び</h2>
+                                <div class="text">
+                                    <p class="text-center">温水プールやゲームセンターなど、１日では足りない程のエンターテインメントが充実。<br>お子様からご年配の方まで、どなたでも楽しい時間を過ごせます。</p>
+                                    <a href="playground/index.html">
+                                        <div class="more-btn">
+                                            <p class="text">詳しく見る</p>
+                                            <img class="arrow-right" src="img/button1.png" alt="右矢印">
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div> 
+                        <div class="oval-image">
+                            <img src="img/asobi1.png" alt="ゲームセンター">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="news">
+            <div class="bg-news-orange">
+            <!-- max-width:1200pxとmargin:0 auto;かける-->
+                <div class="big-box">
+                    <div class="small-box">
+                        <div class="title-middle"><h2>お知らせ</h2>
+                            <div class="news-box">
+                                <div class="carousel-3d">
+                                    <div class="carousel-3d__container">
+                                        <div class="carousel-3d__slide">
+                                            <img src="img/oshirase2.png" alt="正月画像">
+                                            <div class="news-date">2025.1.1</div>
+                                            <div class="news-text">あけましておめでとうございます。<br>当館の営業開始は、1月2日からとなります。<br>よろしくお願いいたします。</div> 
+                                        </div>
+                                        <div class="carousel-3d__slide">
+                                            <img src="img/oshirase1.png" alt="夏休みの子ども画像">
+                                            <div class="news-date">2025.7.24</div>
+                                            <div class="news-text">夏休み限定！<br>お子様連れのお客様限定で、入館料10%OFF!<br>※小学生までのお子様限定。</div>
+                                        </div>
+                                        
+                                        <div class="carousel-3d__slide">
+                                            <img src="img/oshirase3.png" alt="秋の食事画像">
+                                            <div class="news-date">2025.9.26</div>
+                                            <div class="news-text">秋の幸がいっぱい。<br>海鮮、季節のフルーツ、きのこにお肉！<br>秋を味わいつくしましょう♪</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- ▲ 3Dカルーセルここまで ▲ -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="reservation">
+            <div class="bg-reservation-orange">
+                <!-- max-width:1200pxとmargin:0 auto;かける-->
+                <div class="big-box">
+                    <div class="title-middle"><p class="title-middle-english">reserve now</p><h2>ご予約はこちらから</h2>
+                        <!-- <div class="exterior"><img src="img/top_yoyaku_haikei.png" alt="宿外観画像"></div> -->
+                        <div class="hover-btn-dark"><a href="reservation/index.html"><img class="btn-reservation" src="img/top_yoyakubutton.png" alt="Web予約はこちらボタン"></a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="footer footer-top">
+            <div class="big-box">
+                <div class="hotel-info">
+                    <a href="index.html"><img src="img/kasoupage_logo.png" alt="ロゴ"></a>
+                    <div class="hotel-address-text"><p class="text text-center">大分県由布市湯布院町川上1</p></div>
+                            <div class="sns">
+                            <a href="https://www.instagram.com/"><div class="sns"><img class="instagram" src="img/sns1.png" alt="instagram"></div></a>
+                            <a href="https://www.facebook.com/?locale=ja_JP/"><div class="sns"><img class="facebook" src="img/sns2.png" alt="facebook"></div></a>
+                            </div>
+                </div>
+                <div class="footer-btn">
+                    <div class="footer-nav-big">
+                            <div class="navbig1">
+                                <ul>
+                                    <li><a href="room/index.html"><p class="text">お部屋</p></a></li>
+                                    <li><a href="onsen/index.html"><p class="text">温泉</p></a></li> 
+                                    <li><a href="meal/index.html"><p class="text">お食事</p></a></li>
+                                </ul> 
+                            </div>    
+                            <div class="navbig2">
+                                <ul>
+                                    <li><a href="playground/index.html"><p class="text">遊び</p></a></li>  
+                                    <li><a href="access_map/index.html"><p class="text">館内マップ</p></a></li>
+                                    </ul>
+                            </div>      
+                    </div>
+                    <div class="footer-nav-small">
+                        <ul style="list-style: none">
+                            <li><a href="contact/index.html"><p class="text">お問い合わせ</p></a></li>
+                            <li><a href="access_map/index.html"><p class="text">アクセス</p></a></li>
+                            <li><a href="privacypolicy/index.html"><p class="text">プライバシーポリシー</p></a></li>     
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <p class="text text-center">©2025湯遊の郷</p>
+        </section> 
+
+        
+
+    </main>
+
+</body>
+
+</html>

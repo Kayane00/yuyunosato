@@ -1,0 +1,256 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>湯遊の郷</title>
+<link href="../css/reset.css" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+
+<!--使用フォントに変更 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+<!--jQuery本体-->
+<script src="../js/jquery-1.11.2.min.js"></script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/drawer/3.1.0/css/drawer.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/iScroll/5.1.3/iscroll.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/drawer/3.1.0/js/drawer.min.js"></script>
+
+<!--ready関数-->
+<script>
+$(document).ready(function() {
+  $('.drawer').drawer();
+});
+</script>
+
+</head>
+
+<body>
+    <div class="ch1">
+
+<header>
+        <div>
+            <div class="big-box">
+                <div class="header-contents">
+                    <div class="logo">
+                        <a href="../index.html"><img src="../img/top_logo.png" alt="ロゴ"></a>
+                    </div>
+                    <nav class="header-btn disappear">
+                        <ul>
+                            <li><a href="../room/index.html"><p>お部屋</p></a></li>
+                            <li><a href="../onsen/index.html"><p>温泉</p></a></li>
+                            <li><a href="../meal/index.html"><p>お食事</p></a></li>
+                            <li><a href="../playground/index.html"><p>遊び</p></a></li>
+                            <li><a href="../access_map/index.html"><p>館内マップ</p></a></li>
+                        </ul>
+                    </nav>
+                    <!-- ハンバーガーメニュー -->
+                    <div class="appear">
+                        <body class="drawer drawer--right">
+                            <header role="banner">
+                                <button type="button" class="drawer-toggle drawer-hamburger">
+                                    <span class="sr-only">toggle navigation</span>
+                                    <span class="drawer-hamburger-icon"></span>
+                                </button>
+                                <nav class="drawer-nav" role="navigation">
+                                    <ul class="drawer-menu">
+                                        <li><a class="drawer-menu-item" href="../room/index.html">お部屋</a></li>
+                                        <li><a class="drawer-menu-item" href="../onsen/index.html">温泉</a></li>
+                                        <li><a class="drawer-menu-item" href="../meal/index.html">お食事</a></li>
+                                        <li><a class="drawer-menu-item" href="../playground/index.html">遊び</a></li>
+                                        <li><a class="drawer-menu-item" href="../access_map/index.html">館内マップ</a></li>
+                                        <li><a class="drawer-menu-item" href="https://www.instagram.com/"><img src="../img/sns1.png" alt="インスタ"></a></li>
+                                        <li><a class="drawer-menu-item" href="https://www.facebook.com/?locale=ja_JP/"><img src="../img/sns2.png" alt="フェイスブック"></a></li>
+                                    </ul>
+                                </nav>
+                            </header>
+                        </body>
+                    </div>
+                </div>
+            </div>
+        </div>     
+    </header>
+
+    <main>
+      <div class="contact">
+    <section class="yh1">
+     <p class="pp0">contact</p>
+     <p class="pp1">お問い合わせ</p>
+
+
+    <div class="contact_gazou">
+  <div class="genzaichi1">
+   <img src="../img/otoiawase1.png" alt="現在の位置">
+  </div>
+  </div>
+
+ <div class="cth1">
+ <form action="#" method="post" class="form-grid">
+  <!-- お名前 -->
+  <label for="name" class="form-label">
+    お名前 <img src="../img/hissu.png" alt="必須" class="badge-hissu">
+  </label>
+  <input id="name" name="name" type="text" required placeholder="ゆゆう桃子" class="form-input">
+
+  <!-- フリガナ -->
+  <label for="kana" class="form-label">
+    フリガナ <img src="../img/hissu.png" alt="必須" class="badge-hissu">
+  </label>
+  <input id="kana" name="kana" type="text" required placeholder="例）ユユウモモコ" class="form-input">
+
+  <!-- メールアドレス -->
+  <label for="email" class="form-label">
+    メールアドレス <img src="../img/hissu.png" alt="必須" class="badge-hissu">
+  </label>
+  <input id="email" name="email" type="email" required placeholder="yuyuu@onsenryokan.com" class="form-input">
+
+  <!-- メールアドレス（確認用） -->
+  <label for="email2" class="form-label">
+    メールアドレス（確認用） <img src="../img/hissu.png" alt="必須" class="badge-hissu">
+  </label>
+  <input id="email2" name="email2" type="email" required placeholder="yuyuu@onsenryokan.com" class="form-input">
+
+  <!-- 電話番号（任意例） -->
+  <label for="tel" class="form-label">電話番号</label>
+  <input id="tel" name="tel" type="tel" placeholder="080-1234-5678" class="form-input">
+
+  <!-- お問い合わせ内容 -->
+  <label for="message" class="form-label">
+    お問い合わせ内容 <img src="../img/hissu.png" alt="必須" class="badge-hissu">
+  </label>
+  <textarea
+  id="message" 
+  name="message" 
+  rows="6" 
+  required 
+  class="form-input"
+  placeholder="お問い合わせ内容をご入力ください">
+ </textarea>
+
+<!-- ▼ 個人情報取り扱い本文（スクロール） -->
+<div class="policy-box col2">
+
+  <p>■ 個人情報の管理  </p>
+  <p>当館は、お客様からお預かりした個人情報を適切に管理し、
+漏えい・滅失・改ざん等の防止に努めます。 <br>
+個人情報への不正なアクセスや外部への流出を防ぐため、必要かつ適切な安全管理措置を
+講じます。</p>
+  <p>■ 個人情報の利用目的</p>
+  <p>お客様からいただいた個人情報は、以下の目的でのみ利用いたします。</p>
+
+    <p>お問い合わせ内容への回答やご連絡のため</p>
+    <p>必要に応じた各種ご案内や資料送付のため</p>
+    <p>サービス向上のための参考資料として統計的に利用するため（※個人を特定できない形で）</p>
+
+  <p>■ 個人情報の第三者提供  </p>
+  <p>お客様ご本人からのご要望があった場合は、適切な本人確認のうえ、保有する個人情報の開示・
+訂正・削除に対応いたします。</p>
+  <p>■ 同意について  </p>
+  <p>上記の内容をご確認いただき、個人情報の取り扱いに同意のうえ、
+お問い合わせ内容を送信してください。</p>
+
+</div>
+
+<!-- ▼ 同意チェック（必須） -->
+<label for="agree" class="consent-row col2">
+  <input id="agree" name="agree" type="checkbox" required class="checkbox">
+  <p class="cttx">個人情報取り扱いに同意する</p>
+  <img src="../img/hissu.png" alt="必須" class="badge-hissu">
+</label>
+</form>
+
+ </div>
+
+<!-- 画像ボタン（見た目はそのまま） -->
+ <div class="btn-box">
+<a href="../contact_kakunin/index.html" class="btn-image" onclick="saveAndGo(); this.blur(); return false;">
+  <img src="../img/nyuuryokubotton.png" alt="入力内容の確認へ">
+</a>
+</div>
+
+
+
+    </section>
+        </div>
+
+<section class="footer footer-top">
+        <div class="big-box">
+            <div class="hotel-info">
+                <a href="../index.html"><img src="../img/kasoupage_logo.png" alt="ロゴ"></a>
+                <div class="hotel-address-text"><p class="text text-center">大分県由布市湯布院町川上1</p></div>
+                        <div class="sns">
+                        <a href="https://www.instagram.com/"><div class="sns"><img class="instagram" src="../img/sns1.png" alt="instagram"></div></a>
+                        <a href="https://www.facebook.com/?locale=ja_JP/"><div class="sns"><img class="facebook" src="../img/sns2.png" alt="facebook"></div></a>
+                        </div>
+            </div>
+            <div class="footer-btn">
+                <div class="footer-nav-big">
+                        <div class="navbig1">
+                            <ul>
+                                <li><a href="../room/index.html"><p class="text">お部屋</p></a></li>
+                                <li><a href="../onsen/index.html"><p class="text">温泉</p></a></li> 
+                                <li><a href="../meal/index.html"><p class="text">お食事</p></a></li>
+                            </ul> 
+                        </div>    
+                        <div class="navbig2">
+                            <ul>
+                                <li><a href="../playground/index.html"><p class="text">遊び</p></a></li>  
+                                <li><a href="../access_map/index.html"><p class="text">館内マップ</p></a></li>
+                                </ul>
+                        </div>      
+                </div>
+                <div class="footer-nav-small">
+                    <ul style="list-style: none">
+                        <li><a href="../contact/index.html"><p class="text">お問い合わせ</p></a></li>
+                        <li><a href="../access_map/index.html"><p class="text">アクセス</p></a></li>
+                        <li><a href="../privacypolicy/index.html"><p class="text">プライバシーポリシー</p></a></li>     
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <p class="text text-center">©2025湯遊の郷</p>
+    </section>
+
+
+
+
+
+
+
+
+    </main>
+
+
+    
+
+
+
+
+<script>
+  // 指定IDの value を安全に取得
+  const v = (id) => document.getElementById(id)?.value.trim() ?? "";
+
+  function saveAndGo() {
+    const data = {
+      name:   v('name'),    // お名前
+      kana:   v('kana'),    // フリガナ
+      email:  v('email'),   // メール
+      email2: v('email2'),  // メール(確認)
+      tel:    v('tel'),     // 電話番号
+      msg:    v('message')  // お問い合わせ内容
+    };
+
+    // 確認画面で読む用に保存
+    sessionStorage.setItem('reserve', JSON.stringify(data));
+
+    // 確認ページへ遷移（パスは環境に合わせて）
+    location.href = '../contact_kakunin/index.html';
+  }
+</script>
+
+
+</body>
+
+</html>

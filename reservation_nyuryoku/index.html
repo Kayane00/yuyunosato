@@ -1,0 +1,932 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>湯遊の郷</title>
+<link href="../css/reset.css" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+
+<!--使用フォントに変更 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+<!--jQuery本体-->
+<script src="js/jquery-1.11.2.min.js"></script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/drawer/3.1.0/css/drawer.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/iScroll/5.1.3/iscroll.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/drawer/3.1.0/js/drawer.min.js"></script>
+
+<!--ready関数-->
+<script>
+$(document).ready(function() {
+  $('.drawer').drawer();
+});
+</script>
+
+</head>
+
+<body>
+
+<body>
+    <div class="ch1">
+
+    <header>
+        <div>
+            <div class="big-box">
+                <div class="header-contents">
+                    <div class="logo">
+                        <a href="../index.html"><img src="../img/top_logo.png" alt="ロゴ"></a>
+                    </div>
+                    <nav class="header-btn disappear">
+                        <ul>
+                            <li><a href="../room/index.html"><p>お部屋</p></a></li>
+                            <li><a href="../onsen/index.html"><p>温泉</p></a></li>
+                            <li><a href="../meal/index.html"><p>お食事</p></a></li>
+                            <li><a href="../playground/index.html"><p>遊び</p></a></li>
+                            <li><a href="../access_map/index.html"><p>館内マップ</p></a></li>
+                        </ul>
+                    </nav>
+                    <!-- ハンバーガーメニュー -->
+                    <div class="appear">
+                        <body class="drawer drawer--right">
+                            <header role="banner">
+                                <button type="button" class="drawer-toggle drawer-hamburger">
+                                    <span class="sr-only">toggle navigation</span>
+                                    <span class="drawer-hamburger-icon"></span>
+                                </button>
+                                <nav class="drawer-nav" role="navigation">
+                                    <ul class="drawer-menu">
+                                        <li><a class="drawer-menu-item" href="../room/index.html">お部屋</a></li>
+                                        <li><a class="drawer-menu-item" href="../onsen/index.html">温泉</a></li>
+                                        <li><a class="drawer-menu-item" href="../meal/index.html">お食事</a></li>
+                                        <li><a class="drawer-menu-item" href="../playground/index.html">遊び</a></li>
+                                        <li><a class="drawer-menu-item" href="../access_map/index.html">館内マップ</a></li>
+                                        <li><a class="drawer-menu-item" href="https://www.instagram.com/"><img src="../img/sns1.png" alt="インスタ"></a></li>
+                                        <li><a class="drawer-menu-item" href="https://www.facebook.com/?locale=ja_JP/"><img src="../img/sns2.png" alt="フェイスブック"></a></li>
+                                    </ul>
+                                </nav>
+                            </header>
+                        </body>
+                    </div>
+                </div>
+            </div>
+        </div>     
+    </header>
+
+    <main>
+  <div class="reservation_nyuryokuu">
+  <section class="yh1">
+     <p class="pp0">reservation</p>
+     <p class="pp1">ご予約</p>
+
+
+    <div class="genzaichi2">
+    <img src="../img/yoyaku_nyuuryoku.png" alt="現在の位置">
+    </div>
+     </div>
+
+    <div class="nlkn">予約内容・個人情報入力</div>
+
+ <div class="cth5">
+ 
+ <section class="reserve-panel">
+  <div class="panel-inner">
+
+    <!-- 見出し＋細いライン -->
+    <p class="panel-title"><span>お部屋タイプ情報・予約内容入力</span></p>
+
+    <!-- 上段：左=写真　右=タイプバッジ＋部屋名 -->
+    <div class="room-head">
+      <div class="room-photo">
+        <!-- 枠だけ画像なら重ねてもOK（不要なら1枚で） -->
+        <!-- <img src="./img/photo_frame.png" class="frame" alt="" aria-hidden="true"> -->
+        <img src="../img/tasogare_typea.png" alt="選択したお部屋の画像がはいる">
+      </div>
+
+      <div class="room-meta">
+        <span class="pill">お部屋タイプ</span>
+        <p class="room-name">お部屋の名前が入る</p>
+      </div>
+    </div>
+
+
+    <!-- チェックイン時刻 -->
+    <div class="row0">
+      <div class="row-label">チェックイン時刻</div>
+      <div class="row-ctrl">
+        <div class="inline">
+          <select class="input-time">
+            <option>15:00</option><option>15:30</option>
+            <option>16:00</option><option>16:30</option>
+            <option>17:00</option><option>17:30</option>
+            <option>17:30</option><option>18:00</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 左に白いピル、右に説明（チェックイン/アウト/食事…） -->
+    <div class="info-grid">
+      <div class="info-row">
+        <span class="pill">チェックイン</span>
+        <div class="info-text">15:00 ～ 18:00（18:00以降になる場合はご相談ください。）</div>
+      </div>
+      <div class="info-row">
+        <span class="pill">チェックアウト</span>
+        <div class="info-text">11:00</div>
+      </div>
+      <div class="info-row">
+        <span class="pill">夕食</span>
+        <div class="info-text">
+ビュッフェダイニング「ゆゆう ごちそう処」<br>
+ (90分間・食べ放題・飲み放題）17：00～21：00 (最終入場 20：30)
+        </div>
+      </div>
+      <div class="info-row">
+        <span class="pill">朝食</span>
+        <div class="info-text">
+ビュッフェダイニング「ゆゆう ごちそう処」<br> 
+(60分間・食べ放題・飲み放題）7：00～10：00 (最終入場 9：30)
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 期限の3行 -->
+    <div class="deadline">
+      <div class="info-row">
+        <span class="pill">予約受付期限</span>
+        <div class="info-text">宿泊日の <b>60日前 0:00</b> から当日 <b>15:00</b> まで</div>
+      </div>
+      <div class="info-row">
+        <span class="pill">予約の変更受付可能日時</span>
+        <div class="info-text">宿泊日の <b>2日前 0:00</b> から当日 <b>15:00</b> まで</div>
+      </div>
+      <div class="info-row">
+        <span class="pill">キャンセル受付可能日時</span>
+        <div class="info-text">宿泊日の <b>8日前 18:00</b> まで</div>
+      </div>
+    </div>
+  </div>
+
+  <!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+
+      <!-- 見出し＋細いライン -->
+    <p class="panel-title"><span>お支払い方法選択</span></p>
+    
+
+<style>
+  :root{
+    --panel:#d4657c;
+    --rail:#ffffff;
+    --card:#ffffff;
+    --ink:#2b2b2b;
+    --sub:#777;
+    --line:#e9e9e9;
+  }
+  body{
+    margin:0;
+    background:#f7efdf;
+    font-family:"Zen Maru Gothic","Noto Sans JP",system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
+    color:#fff;
+  }
+  .wrap{
+    max-width:780px;
+    margin:32px auto;
+    padding:24px;
+    background:var(--panel);
+    border-radius:16px;
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+  }
+  .title{ text-align:center; font-weight:800; letter-spacing:.06em; margin:0 0 8px; }
+  .hr{ height:2px; width:86%; margin:0 auto 18px; background:rgba(255,255,255,.6); border-radius:2px; }
+
+  /* 上段（日付・人数） */
+  .row{
+    display:grid; grid-template-columns: 100px 1fr; gap:12px; align-items:center; margin:10px 0;
+  }
+  .label{ text-align:center; font-weight:700; background:#fff3; padding:.45rem .6rem; border-radius:10px; border:2px solid #fff4; }
+  .input{ height:42px; padding:0 12px; border-radius:10px; border:none; outline:0; background:#fff; color:#333; font-size:14px; }
+  .input.wide{ width:260px } .input.short{ width:120px; text-align:right }
+
+  /* 明細カード */
+  .card{
+    background:var(--card); color:var(--ink); border-radius:12px; padding:18px 18px 12px; box-shadow:0 4px 16px rgba(0,0,0,.08);
+  }
+  .table{ width:100%; border-collapse:collapse; font-weight:700; }
+  .table tr+tr td{ border-top:1px solid var(--line) }
+  .table td{ padding:12px 8px; font-size:14px }
+  .table td:last-child{ text-align:right; color:#9a9a9a }
+  .total{ color:var(--ink)!important; font-size:18px; font-weight:900!important }
+
+  /* ぽち（ラジオ）付きの縦レイアウト */
+  .pay-stack{ position:relative; margin-top:16px; padding-left:44px; }   /* 左に“ぽち”の余白を作る */
+  .pay-stack::before{                /* 縦のガイド線（必要なければ消してOK） */
+    content:""; position:absolute; left:22px; top:10px; bottom:10px; width:2px; background:rgba(255,255,255,.35); border-radius:2px;
+  }
+  .pay-option{ position:relative; margin:18px 0; }
+  .pay-radio{
+    position:absolute; left:-34px; top:18px;   /* ぽちの水平位置・縦位置（カード枠の高さに沿う） */
+    width:24px; height:24px;
+  }
+  .pay-radio input{
+    /* デフォルトのラジオを隠す */
+    position:absolute; inset:0; opacity:0; cursor:pointer;
+  }
+  .pay-radio .dot{
+    position:absolute; inset:0;
+    border:2px solid var(--rail);
+    border-radius:50%;
+    background:transparent;
+    box-shadow:0 0 0 2px rgba(0,0,0,.04);
+  }
+  /* 選択時の白塗り（内側の○） */
+  .pay-radio .dot::after{
+    content:""; position:absolute; left:50%; top:50%;
+    width:12px; height:12px; margin:-6px 0 0 -6px;
+    background:var(--rail); border-radius:50%; transform:scale(0); transition:.12s ease-out;
+  }
+  .pay-radio input:checked + .dot::after{ transform:scale(1) }
+
+  /* カードブランドのダミー */
+  .brands{ display:flex; gap:10px; flex-wrap:wrap; margin:10px 0 6px; }
+  .brand{ background:#f6f6f6; color:#333; border-radius:8px; padding:6px 10px; font-weight:700; font-size:12px; border:1px solid #eee; }
+
+  /* カードフォーム（切り替え表示） */
+  .card-form{ background:#fff; color:#333; border-radius:12px; padding:16px; margin-top:12px; box-shadow:0 6px 20px rgba(0,0,0,.08); display:none; }
+  .card-form.show{ display:block; animation:slide .22s ease-out }
+  @keyframes slide{ from{ transform:translateY(-6px); opacity:.0 } to{ transform:none; opacity:1 } }
+  .grid2{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .lab{ font-size:12px; color:#666; display:block; margin-bottom:6px; font-weight:700 }
+  .card-input{ height:42px; width:100%; border-radius:10px; border:1px solid #e6e6e6; padding:0 12px; font-size:14px; }
+
+  .note{ background:#fff; color:#333; border-radius:10px; padding:14px; line-height:1.7; box-shadow:0 4px 12px rgba(0,0,0,.06); }
+  @media (max-width:660px){ .row{ grid-template-columns:90px 1fr } .input.wide{ width:100% } }
+</style>
+</head>
+<body>
+
+
+<!-- 宿泊日の行だけ row--center を付ける -->
+<div class="row row--center">
+  <div class="row-label">宿泊日</div>
+  <div class="row-ctrl">
+    <div class="inline">
+      <input type="date" class="input-date">
+    </div>
+  </div>
+</div>
+
+<!-- ＝＝＝＝ 数量グリッド（５つ） ＝＝＝＝ -->
+<div class="qty-grid">
+  <!-- 泊数 -->
+  <div class="qty-cell">
+    <div class="qty-label">泊数</div>
+    <div class="qty-ctrl">
+      <input id="qty-nights" type="number" min="1" value="1" class="input-qty">
+    </div>
+  </div>
+
+  <!-- 男性 -->
+  <div class="qty-cell">
+    <div class="qty-label">男性</div>
+    <div class="qty-ctrl">
+      <input id="qty-men" type="number" min="0" value="2" class="input-qty">
+    </div>
+  </div>
+
+  <!-- 女性 -->
+  <div class="qty-cell">
+    <div class="qty-label">女性</div>
+    <div class="qty-ctrl">
+      <input id="qty-women" type="number" min="0" value="2" class="input-qty">
+    </div>
+  </div>
+
+  <!-- 子供 -->
+  <div class="qty-cell">
+    <div class="qty-label">子供</div>
+    <div class="qty-ctrl">
+      <input id="qty-kids" type="number" min="0" value="0" class="input-qty">
+    </div>
+  </div>
+</div>
+
+<!-- ＝＝＝＝ 金額カード ＝＝＝＝ -->
+<div class="card" id="amount-card">
+  <table>
+    <tr><td>消費税</td><td>込み</td></tr>
+    <tr><td>サービス料</td><td>込み</td></tr>
+
+    <!-- 入湯税：別（現地払い）を人数×泊数で自動表示 -->
+    <tr>
+      <td>入湯税</td>
+      <td id="bath-tax-cell">別（現地払い）<span id="bath-tax-amount"></span></td>
+    </tr>
+
+    <!-- 合計金額：人数×泊数（×単価） -->
+    <tr>
+      <td>合計金額</td>
+      <td class="total" id="total-amount">¥79,800</td>
+    </tr>
+  </table>
+</div>
+
+  <!-- ▼▼ ぽち（ラジオ）で選ぶ支払い方法 ▼▼ -->
+  <div class="pay-stack">
+
+    <!-- クレジットカード -->
+    <section class="pay-option" id="optCard">
+      <label class="pay-radio" aria-label="クレジットカード">
+        <input type="radio" name="pay" value="card" checked>
+        <span class="dot"></span>
+      </label>
+
+      <div class="card10">
+      <div class="card">
+        <div style="font-weight:700; color: #2d2d2d;; margin-bottom:10px;">クレジットカードでのオンライン決済</div>
+<div class="brands-img" aria-label="利用可能なカードブランド">
+  <img src="../img/card_shurui.png"     alt="カードの種類"        loading="lazy">
+</div>
+        <div style="margin-bottom: 10px; margin-top: 10px; font-family: Zen Maru Gothic, sans-serif;  font-weight: 700; font-size:14px; color:#2d2d2d">こちらのお支払い方法はクレジットカードによる事前決済となります。</div>
+
+
+        <!-- カード情報フォーム（カード選択時のみ表示） -->
+        <div class="card-form" id="cardForm">
+          <div class="grid2">
+            <label class="lab">カード番号
+              <input class="card-input" id="cardNo" inputmode="numeric" placeholder="6235 8903 4471 6872" maxlength="23">
+            </label>
+            <label class="lab">カード名義
+              <input class="card-input" id="cardName" placeholder="MOMOKO YUYU">
+            </label>
+            <label class="lab">有効期限（MM/YY）
+              <input class="card-input" id="cardExp" inputmode="numeric" placeholder="12/29" maxlength="5">
+            </label>
+            <label class="lab">セキュリティコード
+              <input class="card-input" id="cardCvc" inputmode="numeric" placeholder="123" maxlength="4">
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+    </section>
+    
+
+    <!-- 現地決済 -->
+  
+    <section class="pay-option" id="optCash">
+      <div class="sukimaa">
+      <div class="card local-pay">
+      <label class="pay-radio" aria-label="現地決済">
+        <input type="radio" name="pay" value="cash">
+        <span class="dot"></span>
+      </label>
+      <div class="note">
+        <div style="font-size: 16px; font-weight:800; color: #2d2d2d;; margin-bottom:10px;">現地決済</div>
+        <p>当日、現地にてご精算ください。<br>※ 入湯税は現地でのお支払いとなります。</p>
+      </div>
+      </div>
+      </div>
+    </section>
+
+</div>
+
+<section>
+      <!-- 見出し＋細いライン -->
+    <p class="panel-title"><span>キャンセルポリシー</span></p>
+
+
+    <p class="cancel-lead">
+      キャンセル時の注意事項<br>
+      ご宿泊日の7日前よりキャンセル料が発生致します。
+    </p>
+<div class="sukimaa">
+    <div class="cancel-card" role="region" aria-labelledby="cancel-rule-title">
+      <h3 id="cancel-rule-title" class="cancel-card__title">【キャンセル規定】</h3>
+      <ul class="cancel-rule">
+        <li>当日及び不泊：宿泊料金の100%</li>
+        <li>7日前：宿泊料金の80%</li>
+        <li>14日前：宿泊料金の70%</li>
+        <li>1ヶ月前：宿泊料金の50%</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+
+    <p class="panel-title"><span>予約者情報の入力</span></p>
+
+ <form action="#" method="post" class="form-grid">
+  <!-- お名前 -->
+  <label for="name" class="form-label">
+    お名前 <img src="../img/hissu.png" alt="必須" class="badge-hissu">
+  </label>
+  <input id="name" name="name" type="text" required placeholder="ゆゆう桃子" class="form-input">
+
+  <!-- フリガナ -->
+  <label for="kana" class="form-label">
+    フリガナ <img src="../img/hissu.png" alt="必須" class="badge-hissu">
+  </label>
+  <input id="kana" name="kana" type="text" required placeholder="例）ユユウモモコ" class="form-input">
+
+  <!-- メールアドレス -->
+  <label for="email" class="form-label">
+    メールアドレス <img src="../img/hissu.png" alt="必須" class="badge-hissu">
+  </label>
+  <input id="email" name="email" type="email" required placeholder="yuyuu@onsenryokan.com" class="form-input">
+
+  <!-- メールアドレス（確認用） -->
+  <label for="email2" class="form-label">
+    メールアドレス（確認用） <img src="../img/hissu.png" alt="必須" class="badge-hissu">
+  </label>
+  <input id="email2" name="email2" type="email" required placeholder="yuyuu@onsenryokan.com" class="form-input">
+
+  <!-- 性別 -->
+   
+  <label for="email" class="form-label">
+    性別
+  </label>
+
+  <div class="mannnaka">
+  <div class="gender-options">
+    <label class="gender-option">
+      <input type="radio" name="gender" value="male">
+      <span class="dot"></span>
+      男性
+    </label>
+
+    <label class="gender-option">
+      <input type="radio" name="gender" value="female">
+      <span class="dot"></span>
+      女性
+    </label>
+  </div>
+  </div>
+
+
+  <!-- 生年月日 -->
+  <label for="email" class="form-label">
+    生年月日 
+  </label>
+  <input id="seinen" name="seinen" type="text" class="form-input">
+
+  <!-- 郵便番号 -->
+  <label for="email" class="form-label">
+    郵便番号 <img src="../img/hissu.png" alt="必須" class="badge-hissu">
+  </label>
+  <input id="yubin" name="yubin" type="text" required placeholder="888-8888" class="form-input">
+
+    <!-- 住所 -->
+  <label for="email" class="form-label">
+    住所 <img src="../img/hissu.png" alt="必須" class="badge-hissu">
+  </label>
+  <input id="jyuusho" name="jyuusho"  type="text" required placeholder="東京都文京区" class="form-input">
+
+    <!-- 電話番号 -->
+  <label for="email" class="form-label">
+    電話番号 <img src="../img/hissu.png" alt="必須" class="badge-hissu">
+  </label>
+  <input id="tel" name="tel" type="tel" required placeholder="080-1234-5678" class="form-input">
+
+</section>
+</div>
+
+
+ <!-- 画像ボタン -->
+<div class="btn-box">
+<a href="../reservation_kakunin/index.html" class="btn-image" onclick="saveAndGo(); this.blur(); return false;">
+  <img src="../img/yoyakunaiyounokakunin.png" alt="予約内容の確認へ">
+</a>
+</div>
+
+
+
+</section>
+</main>
+
+
+        
+
+
+<script>
+  /* ---------- 設定 ---------- */
+  const PRICE_PER_PERSON = 39900;  // 1人あたり料金（税・サ込）
+  const BATH_TAX_PER_PAX = 150;    // 入湯税（1人あたり・現地払い）
+
+  /* ---------- 金額計算 ---------- */
+  const paxInput = document.getElementById("pax");
+  const totalEl  = document.getElementById("total");
+  const bathsEl  = document.getElementById("baths");
+
+  function formatJPY(n){ return "¥ " + n.toLocaleString("ja-JP"); }
+  function updateAmount(){
+    const p = Math.max(1, parseInt(paxInput.value)||1);
+    totalEl.textContent = formatJPY(PRICE_PER_PERSON * p);
+    bathsEl.textContent = `別（現地払い）${formatJPY(BATH_TAX_PER_PAX * p)}`;
+  }
+  paxInput.addEventListener("input", updateAmount);
+  updateAmount();
+
+  /* ---------- ぽち（ラジオ）切替でカードフォーム出現 ---------- */
+  const radios   = document.querySelectorAll('input[name="pay"]');
+  const cardForm = document.getElementById('cardForm');
+  function toggleForm(){
+    const val = document.querySelector('input[name="pay"]:checked').value;
+    if(val === 'card'){ cardForm.classList.add('show'); }
+    else{ cardForm.classList.remove('show'); }
+  }
+  radios.forEach(r=>r.addEventListener('change', toggleForm));
+  toggleForm(); // 初期状態
+
+  /* 入力の軽い整形（任意） */
+  document.getElementById('cardNo').addEventListener('input', e=>{
+    let v = e.target.value.replace(/\D/g,'').slice(0,16);
+    v = v.replace(/(\d{4})(?=\d)/g,'$1 ');
+    e.target.value = v;
+  });
+  document.getElementById('cardExp').addEventListener('input', e=>{
+    let v = e.target.value.replace(/\D/g,'').slice(0,4);
+    if(v.length>=3) v = v.slice(0,2)+'/'+v.slice(2);
+    e.target.value = v;
+  });
+</script>
+
+<script>
+  // ===== 設定（必要に応じて数字だけ変えてください） =====
+  const PRICE_MEN   = 18000; // 男性 1名 / 1泊
+  const PRICE_WOMEN = 18000; // 女性 1名 / 1泊
+  const PRICE_KIDS  = 12000; // 子供 1名 / 1泊
+  const BATH_TAX    = 150;   // 入湯税 1名 / 1泊（現地払い）
+
+  // ※部屋数による加算がある場合はここで設定（なければ 0 のまま）
+  const ROOM_SURCHARGE_PER_NIGHT = 0; // 1部屋 / 1泊あたり加算
+
+  // ===== 要素取得 =====
+  const $nights = document.getElementById('qty-nights');
+  const $rooms  = document.getElementById('qty-rooms');
+  const $men    = document.getElementById('qty-men');
+  const $women  = document.getElementById('qty-women');
+  const $kids   = document.getElementById('qty-kids');
+
+  const $total  = document.getElementById('total-amount');
+  const $bath   = document.getElementById('bath-tax-amount'); // 「別（現地払い）」の後に金額だけを出す
+
+  // ===== ユーティリティ =====
+  const toYen = n => '¥' + (Math.max(0, Math.floor(n))).toLocaleString();
+
+  function readInt($el, fallback = 0) {
+    const v = parseInt($el?.value, 10);
+    return Number.isFinite(v) ? v : fallback;
+  }
+
+  // ===== 計算本体 =====
+  function recalc() {
+    const nights = Math.max(1, readInt($nights, 1));
+    const rooms  = Math.max(1, readInt($rooms, 1));
+    const men    = Math.max(0, readInt($men, 0));
+    const women  = Math.max(0, readInt($women, 0));
+    const kids   = Math.max(0, readInt($kids, 0));
+
+    // 宿泊単価 × 人数 × 泊数
+    const peopleSubtotalPerNight =
+      men   * PRICE_MEN   +
+      women * PRICE_WOMEN +
+      kids  * PRICE_KIDS;
+
+    const peopleTotal = peopleSubtotalPerNight * nights;
+
+    // 部屋数加算（必要なければ 0 のまま）
+    const roomSurcharge = rooms * ROOM_SURCHARGE_PER_NIGHT * nights;
+
+    // 入湯税（現地払い）
+    const bathTax = (men + women + kids) * BATH_TAX * nights;
+
+    // 合計（表示用：税サ込の宿泊費のみ。入湯税は別表示）
+    const grandTotal = peopleTotal + roomSurcharge;
+
+    // 画面反映
+    $total.textContent = toYen(grandTotal);
+    $bath.textContent  = bathTax > 0 ? ' ' + toYen(bathTax) : '';
+  }
+
+  // 変更時に再計算
+  [$nights, $rooms, $men, $women, $kids].forEach($ =>
+    $?.addEventListener('input', recalc)
+  );
+
+  // 初期表示
+  recalc();
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const payRadios = document.querySelectorAll('input[name="pay"]');
+  const cardForm = document.getElementById("cardForm");
+
+  // 初期状態：カード選択時のみ表示
+  function toggleCardForm() {
+    const selected = document.querySelector('input[name="pay"]:checked')?.value;
+    if (selected === "card") {
+      cardForm.style.display = "block";
+    } else {
+      cardForm.style.display = "none";
+    }
+  }
+
+  payRadios.forEach(r => r.addEventListener("change", toggleCardForm));
+  toggleCardForm(); // ページ読み込み時の初期反映
+});
+</script>
+
+
+ <!-- ページの一番下（</body> の直前）に追加 -->
+<script>
+  // 一覧ページで保存した部屋情報を反映
+  document.addEventListener('DOMContentLoaded', () => {
+    let data = {};
+    try {
+      data = JSON.parse(sessionStorage.getItem('selectedRoom') || '{}');
+    } catch (_) {}
+
+    // 部屋名の反映（候補セレクタを順に探す）
+    const nameEl =
+      document.querySelector('.room-meta .room-name') ||
+      document.querySelector('#room-name') ||
+      document.querySelector('.room-name');
+    if (nameEl && data.name) nameEl.textContent = data.name;
+
+    // 写真の反映（<img> をなるべく直接つかむ）
+    const imgEl =
+      document.querySelector('.room-photo img') ||   // 包装要素がある場合
+      document.querySelector('img.room-photo')   ||  // 画像自身にクラスが付いている場合
+      document.querySelector('.room-photo');         // 画像要素そのものが .room-photo の場合
+    if (imgEl && data.img) imgEl.src = data.img;
+
+    // 使い終わったら消したい場合は以下を有効化
+    // sessionStorage.removeItem('selectedRoom');
+  });
+</script>   
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const formElements = document.querySelectorAll('input, select, textarea');
+
+    // 保存されているデータを読み込み（戻るボタン対応）
+    const saved = JSON.parse(sessionStorage.getItem('reserveData') || '{}');
+    formElements.forEach(el => {
+      if (saved[el.name]) el.value = saved[el.name];
+    });
+
+    // 入力イベントで自動保存
+    formElements.forEach(el => {
+      el.addEventListener('change', () => {
+        const data = {};
+        formElements.forEach(i => (data[i.name] = i.value));
+        sessionStorage.setItem('reserveData', JSON.stringify(data));
+      });
+    });
+
+    // 送信ボタン押下で次ページへ移動
+    const form = document.querySelector('form');
+    if (form) {
+      form.addEventListener('submit', e => {
+        e.preventDefault(); // ページ遷移制御
+        const data = {};
+        formElements.forEach(i => (data[i.name] = i.value));
+        sessionStorage.setItem('reserveData', JSON.stringify(data));
+        location.href = "../reservation_kakunin/index.html";
+      });
+    }
+  });
+</script>
+
+
+
+<script>
+// ---------- 小道具 ----------
+const $  = (sel,root=document) => root.querySelector(sel);
+const $$ = (sel,root=document) => [...root.querySelectorAll(sel)];
+const val = (sel) => {
+  const el = $(sel);
+  if (!el) return "";
+  if ('value' in el)  return (el.value ?? "").trim();
+  return (el.textContent ?? "").trim();
+};
+const num = (sel) => {
+  const n = parseInt(val(sel),10);
+  return Number.isFinite(n) ? n : 0;
+};
+const checkedVal = (sel) => {
+  const el = $(sel);
+  return el ? (el.value ?? "").trim() : "";
+};
+
+// ---------- ここで値を集めて保存 ----------
+$("#toConfirm").addEventListener("click", () => {
+  // 人数（なければ 0）
+  const men   = num("#qty-men");
+  const women = num("#qty-women");
+  const kids  = num("#qty-kids");
+
+  const data = {
+    // お部屋タイプ（「部屋名」「選択したタイプ」などに合わせて適宜セレクタを変えて下さい）
+    oheyatype : val("#roomType") || val(".room-name") || val("#oheyatype"),
+
+    // 宿泊日
+    hinichi   : val('input[name="stay-date"]') || val("#stayDate"),
+
+    // 予約人数（合計）
+    ninzuu    : (men + women + kids) || num("#ninzuu"),
+
+    // チェックイン時刻（セレクト）
+    jikan     : val("#input-time") || val('select[name="checkin-time"]'),
+
+    // 支払い方法（ラジオ）
+    cash      : checkedVal('input[name="pay"]:checked') || val("#payMethod"),
+
+    // お支払い金額
+    nedan     : val("#amount") || val("#calcTotal")
+  };
+
+  sessionStorage.setItem("reserve", JSON.stringify(data));
+  // ※あなたの確認ページのパスに合わせて変更
+  location.href = "../reservation_kakunin/index.html";
+});
+</script>
+
+<script>
+  // 値を安全に取るヘルパ
+  const val = (sel) => (document.querySelector(sel)?.value ?? '').trim();
+
+  function goConfirm() {
+    // …既存の項目…
+
+    // 予約人数（どちらかがあればOK）
+    const men   = +val('#qty-men')   || 0;
+    const women = +val('#qty-women') || 0;
+    const kids  = +val('#qty-kids')  || 0;
+
+    const data = {
+      // 既存の保存項目…
+      ninzuu:                           // ①合計セレクト or ②3つの合計
+        val('[name="ninzuu"]') ||
+        String(men + women + kids),
+
+      // 性別（ラジオ）
+      sex: document.querySelector('input[name="sex"]:checked')?.value || ''
+    };
+
+    sessionStorage.setItem('reserve', JSON.stringify(data));
+    location.href = '../reservation_kakunin/index.html';
+  }
+</script>
+
+<script>
+  function saveAndGo(){
+    // …既存の保存処理…
+
+    // ▼ チェックイン時刻を保存
+    const sel = document.querySelector('.input-time');
+    const time = sel
+      ? (sel.value && sel.value.trim()) || sel.options[sel.selectedIndex].text.trim()
+      : '';
+    sessionStorage.setItem('jikan', time);
+
+    // ▼ 確認ページへ
+    location.href = '../reservation_kakunin/index.html';
+  }
+
+</script>
+
+<script>
+(() => {
+  // 文字取得ヘルパ
+  const txt = (sel) => (document.querySelector(sel)?.textContent ?? '').trim();
+
+  // 支払い方法の表示名
+  const getPayLabel = () => {
+    const r = document.querySelector('input[name="pay"]:checked');
+    if (!r) return '';
+    return r.closest('label')?.getAttribute('aria-label')
+        || (r.value === 'card' ? 'クレジットカード'
+            : r.value === 'cash' ? '現地決済'
+            : r.value);
+  };
+
+  // 合計金額（#total-amount のテキスト）
+  const getTotal = () => txt('#total-amount');
+
+  // 保存して確認ページへ
+  function saveAndGo() {
+    try {
+      sessionStorage.setItem('pay',   getPayLabel());
+      sessionStorage.setItem('nedan', getTotal());
+    } catch(e) { console.warn(e); }
+
+    // 確認ページへ
+    location.href = '../reservation_kakunin/index.html';
+  }
+
+  // ★ここが重要★
+  // 「確認へ進む」系のリンク/ボタンをすべてフックして saveAndGo() を実行
+  document.addEventListener('DOMContentLoaded', () => {
+    // 1) aタグで直接遷移してしまうパターンを止めて保存→遷移
+    document.querySelectorAll(
+      'a[href*="reservation_kakunin/index.html"], a.reserve-link'
+    ).forEach(a => {
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        saveAndGo();
+      });
+    });
+
+    // 2) 画像ボタン等（onclick を付け忘れても動くように）
+    document.querySelectorAll('.btn-image, .js-go-confirm').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        saveAndGo();
+      });
+    });
+
+    // 3) 念のため：支払い方法を変更した瞬間にも保存
+    document.querySelectorAll('input[name="pay"]').forEach(r => {
+      r.addEventListener('change', () => {
+        sessionStorage.setItem('pay', getPayLabel());
+      });
+    });
+
+    // 4) 金額がJSで後から書き換わるなら監視して常に最新を保存
+    const total = document.getElementById('total-amount');
+    if (total) {
+      const mo = new MutationObserver(() => {
+        sessionStorage.setItem('nedan', getTotal());
+      });
+      mo.observe(total, { childList:true, characterData:true, subtree:true });
+      // 初期値も保存
+      sessionStorage.setItem('nedan', getTotal());
+    }
+  });
+})();
+</script>
+
+<section class="footer footer-top">
+        <div class="big-box">
+            <div class="hotel-info">
+                <a href="../index.html"><img src="../img/kasoupage_logo.png" alt="ロゴ"></a>
+                <div class="hotel-address-text"><p class="text text-center">大分県由布市湯布院町川上1</p></div>
+                        <div class="sns">
+                        <a href="https://www.instagram.com/"><div class="sns"><img class="instagram" src="../img/sns1.png" alt="instagram"></div></a>
+                        <a href="https://www.facebook.com/?locale=ja_JP/"><div class="sns"><img class="facebook" src="../img/sns2.png" alt="facebook"></div></a>
+                        </div>
+            </div>
+            <div class="footer-btn">
+                <div class="footer-nav-big">
+                        <div class="navbig1">
+                            <ul>
+                                <li><a href="../room/index.html"><p class="text">お部屋</p></a></li>
+                                <li><a href="../onsen/index.html"><p class="text">温泉</p></a></li> 
+                                <li><a href="../meal/index.html"><p class="text">お食事</p></a></li>
+                            </ul> 
+                        </div>    
+                        <div class="navbig2">
+                            <ul>
+                                <li><a href="../playground/index.html"><p class="text">遊び</p></a></li>  
+                                <li><a href="../access_map/index.html"><p class="text">館内マップ</p></a></li>
+                                </ul>
+                        </div>      
+                </div>
+                <div class="footer-nav-small">
+                    <ul style="list-style: none">
+                        <li><a href="../contact/index.html"><p class="text">お問い合わせ</p></a></li>
+                        <li><a href="../access_map/index.html"><p class="text">アクセス</p></a></li>
+                        <li><a href="../privacypolicy/index.html"><p class="text">プライバシーポリシー</p></a></li>     
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <p class="text text-center">©2025湯遊の郷</p>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>

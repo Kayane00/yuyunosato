@@ -1,0 +1,4151 @@
+@charset "utf-8";
+/* CSS Document */
+
+/* ---------------------------------------------PC--------------------------------------------- */
+
+/* ------------------------------共通------------------------------ */
+.big-box{
+    max-width:1200px;
+    margin:0 auto;
+    font-family: "Zen Maru Gothic", sans-serif;   
+}
+
+.small-box{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5%;
+    padding: 4%;
+}
+
+h1{
+    font-size: 48px;
+    font-weight: 700;
+    color: #ffffff;
+    font-family: "Zen Maru Gothic", sans-serif;
+}
+
+@media(width<768px) {
+    h1{
+        font-size: 40px;
+    }
+}
+
+h2{
+    font-size: 39px;
+    font-weight: 700;
+    color: #D4657C;
+    padding-top: 100px;
+    margin-bottom: 80px;
+    font-family: "Zen Maru Gothic", sans-serif;
+}
+
+@media(width<768px) {
+    h2{
+        font-size: 32px;
+    }
+    }
+
+h3{
+    font-size: 23px;
+    font-weight: 700;
+    color: #2D2D2D;
+    font-family: "Zen Maru Gothic", sans-serif;
+}
+
+@media(width<768px) {
+    h3{
+        font-size: 19px;
+    }
+}
+
+.remarks{
+    font-size: 11px;
+    font-weight: 700;
+    color: #2D2D2D;
+}
+
+.btn-reservation-fixed{
+    position: fixed;
+    top: 82%;
+    right: 5%;
+    z-index: 9999;
+}
+
+@media(width<768px) {
+    .btn-reservation-fixed{
+        position: fixed;
+        top: 83%;
+        right: 6%;
+        z-index: 9999;
+    }
+    }
+
+.title-middle-english{
+    font-size: 39px;
+    color: #2D2D2D;
+    margin-top: 250px;
+}
+
+.text{
+    font-size: 16px;
+    font-weight: 700;
+    color: #2D2D2D;
+    line-height: 40px;
+    font-family: "Zen Maru Gothic", sans-serif;
+}
+
+@media(width<768px) {
+    .text{
+        font-size: 14px;
+    }
+}
+
+.text-center{
+    font-weight: 700;
+    text-align: center;
+}
+
+.more-btn{
+    display: flex;
+    margin-top: 50px;
+    margin-bottom: 100px;
+}
+
+.arrow-right{
+    margin-left: 20px;
+}
+
+.shadow{
+    text-shadow: 3px 3px 3px 3px;
+}
+
+.hover-btn-dark:hover{
+  filter: brightness(0.5); 
+}
+
+
+
+
+
+/* ------------------------------TOPページ------------------------------ */
+
+/* ---------------header--------------- */
+.header-contents{
+    display: flex;
+    list-style-type: none;
+    justify-content: space-between;
+    padding: 4% 3% 0 3%;
+}
+
+.logo img{
+    width: 22vw;
+}
+
+
+@media(width<768px) {
+.logo img{
+    width: 25vw;
+}
+}
+
+.header-btn{
+    font-size: 23px;
+    color: #ffffff;
+    width: 100%;
+}
+
+@media(width<768px) {
+    .header-btn{
+        font-size: 19px;
+    }
+}
+
+.header-btn a{
+    color: #ffffff;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+nav ul{
+    flex-wrap: wrap;
+    display: flex;
+    list-style-type: none;
+    justify-content: space-between;
+}
+
+@media(width>767px) {
+    nav ul{
+        flex-wrap: wrap;
+        display: flex;
+        list-style-type: none;
+        justify-content: space-between;
+        margin-left: 16%;
+        background-color: #f18c33b8;
+        border-radius: 35px;
+        padding: 12px 23px;
+    }
+}
+
+
+/* ===ハンバーガーメニュー=== */
+.drawer-menu{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: url(../img/hamburger.png);
+    height: 100%;
+    margin-bottom: 20%;
+    text-align: center;
+    width: 100%;
+}
+
+@media(width>767px) {
+.appear{
+    display:none;
+}
+}
+
+@media(width<768px) {
+.disappear{
+    display:none;
+}
+}
+
+@media(width<768px) {
+.header-btn{
+    font-size: 19px;
+}
+}
+
+
+/* ---------------first-view--------------- */
+.bg-first-view{
+    background-image: url('../img/firstview_1.png');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+}
+
+.catchphrase {
+    background-image: url(../img/firstview_flower_orange.png);
+    background-repeat: no-repeat;
+    padding: 100px 0 100px 0;
+    background-position: 56px;
+    margin-top: 7%;
+    margin-left: 7%;
+    transform: rotate(-3deg); /* ← 回転を残す */
+}
+
+@media(width<768px) {
+.catchphrase {
+    font-size: 36vw;
+    background-size: 30vw;
+    margin-top: 10vw;
+    margin-left: 14%;
+}
+}
+
+.first-view h1{
+    font-size: 4vw;
+    text-shadow: 1px 1px 11px #bbb;
+}
+
+@media (width < 768px) {
+.first-view h1{
+    font-size: 5vw;
+}
+}
+
+@media (width < 768px) {
+.onsen h2, .meal h2, .playground h2{
+    padding-top: 0;
+}
+}
+
+.catchphrase.fadein {
+    opacity: 0;
+    transform: rotate(-3deg) translateY(20px);
+    animation: fadeIn 1.5s ease forwards;
+}
+
+@keyframes fadeIn {
+    from {
+    opacity: 0;
+    transform: rotate(-3deg) translateY(20px);
+    }
+    to {
+    opacity: 1;
+    transform: rotate(-3deg) translateY(0);
+    }
+}
+
+.catchphrase.fadein.active {
+    opacity: 1;
+    transform: rotate(-3deg) translateY(0); /* 回転を維持したまま上がる */
+}
+
+
+/* ---------------aboutus--------------- */
+.bg-aboutus{
+    background-image: url('../img/yadonituite_haikei1.png'),  url('../img/firstview_1.png');
+    background-position: center 0, center;
+    background-size: cover;
+    background-attachment: local, fixed;
+}
+
+.bg-aboutus .big-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20% 4%;
+}
+
+.text-pink{
+    font-size: 48px;
+    color: #D4657C;
+}
+
+
+/* ---------------onsen--------------- */
+.bg-onsen{
+    background-image: url(../img/onsen_1.png);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 1000px;
+}
+
+.bg-onsen-orange{
+    background-image: url(../img/top_bg2.png);
+    background-size: cover;
+    background-position: center;
+    height: 1000px;
+    display: flex;
+    align-items: center;
+}
+
+.onsen h2::before {
+        content: "";
+        display: inline-block;
+        background: url("../img/onsen_irasuto1.png") no-repeat center/contain;
+        width: 100px;
+        height: 100px;
+        margin-right: -44px;
+    }
+
+.onsen .text{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+@media(width<768px) {
+.onsen .small-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5%;
+    padding: 4%;
+}
+}
+
+@media(width<768px) {
+.more-btn{
+    display: flex;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+}
+
+@media(width<768px) {
+.oval-image img{
+    width: 80%;
+}
+}
+
+@media(width<768px) {
+.oval-image {
+    text-align: center;
+}
+}
+
+
+/* ---------------meal--------------- */
+.bg-meal{
+    background-image: url(../img/meal_1.png);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 1000px;
+}
+
+.bg-meal-orange{
+    background-image: url(../img/top_bg3.png);
+    background-size: cover;
+    background-position: center;
+    height: 1000px;
+    display: flex;
+    align-items: center;
+}
+
+.meal h2::before {
+    content: "";
+    display: inline-block;
+    background: url("../img/meal_illust_1.png") no-repeat center/contain;
+    width: 100px;
+    height: 100px;
+    margin-right: -44px;
+}
+
+.meal .text{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+@media(width<768px) {
+.meal .small-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5%;
+    padding: 4%;
+}
+}
+
+
+/* ---------------playground--------------- */
+.bg-playground{
+    background-image: url(../img/playground_1.png);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 1000px;
+}
+
+.bg-playground-orange{
+    background-image: url(../img/top_bg4.png);
+    background-size: cover;
+    background-position: center;
+    height: 1000px;
+    display: flex;
+    align-items: center;
+}
+
+.playground h2::before {
+    content: "";
+    display: inline-block;
+    background: url("../img/asobi_irasuto1.png") no-repeat center/contain;
+    width: 100px;
+    height: 100px;
+    margin-right: -44px;
+}
+
+.playground .text{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+@media(width<768px) {
+.playground  .small-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5%;
+    padding: 4%;
+}
+}
+
+
+/* ---------------news--------------- */
+.bg-news-orange{
+    background-image: url(../img/top_bg5.png);
+    background-size: cover;
+    background-position: center;
+    height: 1000px;
+    display: flex;
+    align-items: center;
+}
+
+.news h2{
+    padding-top: 0;
+}
+
+.news .text{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+.news-box{
+    display: flex;
+    flex-direction: row;
+        align-items: center;
+}
+
+.news-contents{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.news-text{
+    color: #ffffff;
+    background-color: #F992A8;
+    padding: 20px;
+}
+
+.news .arrow-right {
+    margin-left: 0;
+}
+
+.news .small-box{
+    padding: 0;
+}
+
+/* ===3Dカルーセル=== */
+/* 3Dカルーセル全体 */
+.carousel-3d {
+    perspective: 1200px;
+    width: 100%;
+    max-width: 900px; /* ← カルーセル全体の幅を広げる */
+    margin: 60px auto;
+    position: relative;
+    height: 500px; /* ← 高さを増やす */
+    overflow: visible;
+}
+
+/* スライドのコンテナ */
+.carousel-3d__container {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    transform-style: preserve-3d;
+    transition: transform 1s;
+}
+
+/* 各スライド */
+.carousel-3d__slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform-origin: center center;
+}
+
+/* 画像を大きく、比率を保って中央に配置 */
+.carousel-3d__slide img {
+    font-size: 11px;
+    width: 120%;
+}
+
+  /* テキスト部分 */
+.carousel-3d__slide .news-date,
+.carousel-3d__slide .news-text {
+    text-align: center;
+    margin-top: 12px;
+    color: #ffffff;
+
+}
+
+.carousel-3d__slide .news-date {
+    font-weight: 700;
+    color: #2d2d2d
+}
+
+.carousel-3d__slide .news-text {
+    font-size: 11px;
+    width: 150%;
+    font-weight: 700;
+    line-height: 20px;
+}
+
+/* スライドの配置（奥行きを増やす） */
+.carousel-3d__slide:nth-child(1) {
+    transform: rotateY(0deg) translateZ(500px);
+}
+
+.carousel-3d__slide:nth-child(2) {
+    transform: rotateY(120deg) translateZ(500px);
+}
+
+.carousel-3d__slide:nth-child(3) {
+    transform: rotateY(240deg) translateZ(500px);
+}
+
+
+/* ---------------reservation--------------- */
+.bg-reservation-orange{
+    background-image: url(../img/top_bg6.png);
+    background-size: cover;
+    background-position: center;
+    height: 1000px;
+    display: flex;
+    align-items: center;
+    display: flex;
+    align-items: center;
+}
+
+.exterior{
+    background-size: cover;
+    background-position: center;
+}
+
+.reservation .big-box{
+    background-image: url(../img/top_yoyaku_haikei.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 80%;
+    height: 76%;
+}
+
+.reservation h2{
+    font-size: 39px;
+    color: #ffffff;
+    font-weight: 700;
+    padding-top: 0;
+}
+
+@media(width<768px) {
+.reservation h2{
+    font-size: 32px;
+    margin-bottom: 26px;
+}
+}
+
+.reservation .title-middle-english{
+    font-size: 36px;
+    color: #ffffff;
+    padding-top: 220px;
+    margin-top: 0;
+}
+
+@media(width<768px) {
+.reservation img{
+    width: 25%;
+}
+}
+
+@media(width<768px) {
+.reservation .title-middle-english{
+    font-size: 30px;
+    padding-top: 307px;
+}
+}
+
+.reservation .title-middle{
+    text-align-last: center;
+}
+
+.btn-reservation{
+    margin-bottom: 30px;
+}
+
+.reservation-detail{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 3%;
+}
+
+.btn-reservation-detail{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* ---------------？不要？footer--------------- */
+.footer-top{
+    margin-top: -200px;
+}
+
+
+/* ------------------------------SP------------------------------ */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ------------------------------温泉ページ------------------------------ */
+.kasou-kbg{
+    background-image: url(../img/bgc.png);
+    background-repeat: no-repeat;
+    margin: auto 0;
+    background-attachment: fixed; /* 背景画像を固定 */
+    background-size: cover; /* 画面全体にフィット */
+}
+
+.kasou-kbg .yh1{
+    background-image: url(../img/meal_cloud_1.png);
+    background-repeat: no-repeat;
+    background-size: 25%;
+    background-position: center;
+    
+}
+
+
+.k-title{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    margin-bottom: 80px;
+    text-align: center;
+}
+
+.ENT-TITLE{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    margin-bottom: 80px;
+    margin-top: 100PX;
+    text-align: center;
+    }
+
+.k-title-text{
+    position: absolute;
+    text-align: center;
+}
+
+.k-main{
+    display: flex;
+    justify-content: center;
+}
+
+.k-main img{
+    margin-right: 40px;
+}
+
+.k-main .k-text{
+    display: flex;
+    text-align: center; 
+}
+
+.k-text{
+    display: flex;
+    align-items: center;
+    line-height:30px;
+    color: #2D2D2D; 
+    font-size: 16px;
+    text-align: center; 
+}
+
+.k-1{
+    margin-right: 100px;
+}
+
+.k1-2{
+    display: flex;
+    margin-top: 100px;
+    justify-content: center;
+}
+
+.k1-2 img{
+    border-radius: 15%;
+}
+
+.k3-4 img{
+    border-radius: 15%;
+}
+
+.k1-2 h3{
+    text-align: center;
+    color: #73B355;
+    margin-bottom: 20PX;
+}
+
+.k1-2 p{
+    text-align: center;
+}
+
+.k3-4 p{
+    text-align: center;
+}
+
+.k3-4{
+    display: flex;
+    margin-top: 100px;
+    justify-content: center;
+}
+
+.k3-4 h3{
+    text-align: center;
+    color: #73B355;
+    margin-bottom: 20PX;
+}
+
+.k5-6{
+    display: flex;
+    margin-top: 40px;
+    justify-content: center;
+}
+
+.k-title h2{
+    font-size: 23px;
+    color: #73B355;
+}
+
+.ktext-bg{
+    background-color: #ffffff;
+    border-radius: 11%;
+    padding: 6%;
+    margin:40px 50px 0px 50px;
+    background-size: 50%;
+}
+
+.ENTtext-bg{
+    background-color: #ffffff;
+    border-radius: 11%;
+    padding: 2%;
+    margin:0 auto;
+    margin-top: 40PX;
+    max-width: 65%;
+    text-align: center;   
+}
+
+
+.ENTtext-bg H3{
+    text-align: center;
+    color: #73B355;
+    margin-bottom: 20PX;
+} 
+
+.ENTtext-bg P{
+    text-align: center;
+} 
+
+@media screen and (max-width:767px) {
+.k-title img{
+    width: 32%;
+}
+.k-title{
+    margin:20px 0px 20px 0px
+}
+
+.k-main{
+    display: inline;
+    border: 1px solid rgb(32, 22, 9);
+}
+    
+.k-main img{
+    width:65% ;
+}
+
+.k-text{
+    font-size: 14px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.k-1{
+    margin:0px 10px 0px 10px   
+}
+
+.k1-2{
+    display: flex;
+    margin-top: 100px;
+    justify-content: center;
+}
+
+.k1-2 img{
+    border-radius: 15%;
+    width: 88%;
+}
+
+.k3-4 img{
+    border-radius: 15%;
+    max-width: 88%;
+}
+
+.k1-2 h3{
+    text-align: center;
+    color: #73B355;
+    margin-bottom: 15PX;
+}
+
+
+.k3-4{
+    margin-top: 50px;
+}
+
+.k3-4 h3{
+    text-align: center;
+    color: #73B355;
+    margin-bottom: 20PX;
+}
+
+.k5-6{
+    margin-top: 25px;
+    justify-content: center;
+}
+
+.k-title h2{
+    font-size: 23px;
+    color: #73B355;
+}
+
+.ktext-bg{
+    background-color: #ffffff;
+    border-radius: 8%;
+    padding: 6%;
+    margin:20px 25px 0px 25px;
+    background-size: 80%;
+}
+
+.ktext-bg p{
+    font-size: 14px;
+}
+
+.ENT-TITLE img{
+    width: 32%;
+}
+
+.Ent-img{
+    max-width: 80%;
+    justify-content: center;
+}
+
+}
+
+
+
+
+
+
+
+/* ------------------------------プライバシーポリシーページ------------------------------ */
+.bh1{
+background-image: url(../img/pp_haikei.png);  
+background-size: cover;
+background-position: center;
+
+}
+
+.yh1{
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 160px;
+}
+
+
+.pp0{
+font-size: 36px;
+font-family: "Zen Maru Gothic", sans-serif; 
+font-weight: 700;
+color: #D4657C;  
+text-align: center;
+margin-top: 100px;
+
+}
+
+
+.pp1{
+font-size: 48px;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+color: #D4657C;  
+text-align: center;
+margin-bottom: 100px;
+
+}
+
+.pp2{
+font-size: 16px;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+color: #2D2D2D;
+text-align: center; 
+margin-bottom: 50px;
+}
+
+.pp3{
+font-size: 23px;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+color: #2D2D2D;
+text-align: center; 
+margin-bottom: 50px;
+}
+
+.pp4{
+font-size: 16px;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+color: #2D2D2D;
+text-align: center; 
+margin-bottom: 30px;
+}
+
+.pp5{
+font-size: 16px;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+color: #2D2D2D;
+text-align: center; 
+margin-bottom: 100px;
+}
+
+
+
+
+
+
+
+
+/* ------------------------------コンタクトページ------------------------------ */
+.genzaichi1{
+width: 600px;
+margin: 0 auto;
+margin-bottom: 80px
+}
+
+
+.ch1{
+background-image: url(../img/contact_haikei.png);  
+background-size: cover;
+background-position: center;
+}
+
+.cth1{
+background-color: #D4657C;
+width: 800px;
+height: 1020px;
+background-size: cover;
+border-radius: 7px;
+padding: 40px;
+max-width: 1200px;
+margin: 0 auto;
+margin-bottom: 50px;
+} 
+
+.form-input{
+width: 100%;
+max-width:380px ;
+background: #ffffff;   
+font-size: 16px;
+margin-left: 90px;
+padding: 10px;
+border-radius: 7px;
+border: #ffffff;
+min-height: 45px; 
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;        
+color: #2D2D2D
+
+
+}
+
+.form-input::placeholder {
+color: #bbb;       /* ← お好みで薄いグレーに */
+opacity: 1;        /* ← 一部ブラウザで薄くなりすぎるのを防ぐ */
+}
+
+.form-input:focus {
+outline: none;          /* ← これで黒い枠を消せる！ */
+
+}
+
+textarea.form-input {
+height: 200px;         /* ← ここで縦の高さを固定！好きなpxに変更OK */
+resize: none;          /* ← これでユーザーが大きさを変えられなくなる */
+padding: 12px;
+line-height: 1.6;
+box-sizing: border-box;
+}
+
+.form-grid{
+display: grid;
+grid-template-columns: 220px 1fr;   /* ← ここが狭いと縦に割れて見える */
+column-gap: 24px;
+row-gap: 40px;
+}
+
+
+
+.form-label{
+display: flex;
+align-items: center;
+justify-content: left;  
+gap: 10px;                  /* 文字と必須の間 */
+white-space: nowrap;        /* ← これで「お名前」のような縦割れを防止 */
+font-size: 18px;
+color: #fff;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+
+/* 万一どこかで縦書き指定が入っていた場合の保険 */
+writing-mode: horizontal-tb;
+text-orientation: mixed;
+}
+
+.form-label[for="message"] {
+align-items: flex-start;
+padding-top: 14px;
+}
+
+.badge-hissu{
+height: 20px;
+display: inline-block;
+}
+
+
+/* 右カラムにだけ置きたい要素用 */
+.col2 { grid-column: 2 / 3; }
+
+/* スクロールボックス */
+.policy-box{
+  background: #fff;
+  color: #333;
+  border-radius: 10px;
+  border: 1px solid #f0e7e6;
+  padding: 16px 18px;
+  max-height: 200px;   /* ← 縦幅を固定 */
+  overflow: auto;      /* ← はみ出したらスクロール */
+  box-sizing: border-box;
+}
+
+.policy-box p{
+  font-size: 14px;
+  font-family: "Zen Maru Gothic" , sans-serif; 
+  font-weight: 700;    
+  color: #2D2D2D;
+}
+
+.policy-box h3, .policy-box h4{
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+
+.policy-box p{ margin: 0 0 10px; font-size: 14px; line-height: 1.7; }
+
+
+
+/* 同意チェック行（右カラムいっぱいに） */
+.consent-row{
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  margin-top: 12px;
+  user-select: none;
+}
+
+/* ベースはこのままでOK（前に出した appearance:none 版） */
+.checkbox{
+  -webkit-appearance:none; appearance:none;
+  position: relative;             /* ← これを必ず入れる */
+  width:18px; height:18px;
+  background:#fff;
+  border:1px solid #ccc;
+  border-radius:4px;
+  cursor:pointer;
+  outline:none; box-shadow:none;
+}
+
+/* チェックマーク：縦長にして 右下2辺だけ描くのが一番崩れにくい */
+.checkbox::after{
+  content:"";
+  position: absolute;
+  width: 6px;                     /* ✔ の横幅 */
+  height: 10px;                   /* ✔ の縦幅（横より少し長め） */
+  border-right: 2px solid #fff;   /* 右下の2辺だけ描く */
+  border-bottom: 2px solid #fff;
+  border-top: 0; border-left: 0;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -60%) rotate(45deg) scale(0);
+  transform-origin: center;       /* 伸縮の基点を中央に */
+  transition: transform .12s ease-in-out;
+}
+
+/* チェック時ににゅっと出す */
+.checkbox:checked{
+  background:#c4575b;
+  border-color:#c4575b;
+}
+.checkbox:checked::after{
+  transform: translate(-50%, -60%) rotate(45deg) scale(1);
+}
+
+/* チェックされた時だけブランド色に */
+.checkbox:checked{
+background: #c4575b;
+border-color: #c4575b;
+}
+
+
+.checkbox:hover {
+  accent-color: #c4575b;   /* ← ホバーしたときの色 */
+}
+
+.cttx{
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+font-size: 16px;
+}
+
+.btn-box {
+  text-align: center;   /* 位置を中央揃え */
+  margin-top: 24px;
+  margin-bottom: 300px;
+}
+
+.btn-image {
+  width: 120px;          /* 必要に応じてサイズ調整 */
+  height: auto;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+/* ホバー時のアニメーション（薄くなる例） */
+.btn-image:hover {
+  opacity: 0.8;
+}
+
+
+/* ---------------contact kakunin--------------- */
+.cth2{
+background-color: #D4657C;
+width: 800px;
+height: 600px;
+background-size: cover;
+border-radius: 7px;
+padding: 40px;
+max-width: 1200px;
+margin: 0 auto;
+margin-bottom: 50px;
+} 
+
+
+.nlkn{
+font-size: 39px;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+color: #D4657C;  
+text-align: center;
+margin-bottom: 50px;
+}
+
+@media(width<768px) {
+.nlkn{
+font-size: 32px;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+color: #D4657C;  
+text-align: center;
+margin-bottom: 50px;
+}
+}
+
+.label{
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+font-size: 18px;
+color: #fff;    
+margin-bottom: 30px;
+}
+
+
+
+
+
+/* ---------------contact soushin--------------- */
+.cth3{
+background-color: #D4657C;
+width: 800px;
+height: 400%;
+background-size: cover;
+border-radius: 7px;
+padding: 40px;
+max-width: 1200px;
+margin: 0 auto;
+margin-bottom: 50px;
+} 
+
+
+.sk1{
+font-size: 16px;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+color: #ffffff;  
+text-align: center;
+margin-bottom:50px;
+}
+
+.sk2{
+font-size: 16px;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+color: #ffffff;  
+text-align: center;
+margin-bottom:70px;
+}
+
+.sk3{
+font-size: 16px;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+color: #ffffff;  
+text-align: center;
+}
+
+
+
+
+
+
+
+/* ---------------footer--------------- */
+/* footer{
+    background-image: url('');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+}
+
+footer .big-box{
+    display: flex;
+    list-style-type: none;
+} */
+
+
+
+
+
+
+
+
+
+
+/* ------------------------------SP------------------------------ */
+
+
+
+
+@media(width<768px) {
+.text{
+    font-size: 14px;
+}
+}
+
+
+
+/* ------------------------------privacy policy------------------------------ */
+@media(width<768px) {
+.pp0{
+    font-size: 30px;
+}
+}
+
+@media(width<768px) {
+.pp1{
+    font-size: 40px;
+}
+}
+
+@media(width<768px) {
+.pp2{
+    font-size: 14px;
+}
+}
+
+@media(width<768px) {
+.pp3{
+    font-size: 19px;
+}
+}
+
+@media(width<768px) {
+.pp4{
+    font-size: 14px;
+}
+}
+
+
+
+
+
+
+/* ------------------------------アクセスマップページ------------------------------ */
+.kasou_access .pp1{
+    padding-top: 0;
+}
+
+.kasou_access h3{
+    font-size: 39px;
+    color: #D4657C;
+    margin-bottom: 80px;
+}
+
+@media(width<768px) {
+.kasou_access h3{
+    font-size: 32px;
+}
+}
+
+.kasou_access h4{
+    font-size: 23px;
+    font-weight: 700;
+    margin-top: 100px;
+    margin-bottom: 10px;
+}
+
+@media(width<768px) {
+.kasou_access h4{
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 50px;
+    margin-bottom: 10px;
+}
+}
+
+.kasou_access{
+    background-image: url(../img/contact_haikei.png);  
+    background-size: cover;
+    background-position: center;
+}
+
+.kasou_access .yh1{
+    padding: 0;
+}
+
+.map-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+.map-illust{
+    text-align: center;
+}
+
+.map-illust img{
+    width: 80%;
+    text-align: center;
+}
+
+.access-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.kasou_access  .address{
+    margin-bottom: 70px;
+    font-size: 23px;
+}
+
+.google-map{
+    margin-bottom: 45px;
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+    /* 16:9のアスペクト比 */
+    height: 0;
+}
+
+.google-map iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.vehicle{
+    width: 85%;
+}
+
+.vehicle-btn{
+    display: flex;
+    flex-direction: row;
+    column-gap: 10%;
+    margin-bottom: 80px;
+    justify-content: space-between;
+}
+
+.vehicle-btn a{
+    text-decoration: none;
+}
+
+@media(width<768px) {
+.vehicle-btn .text{
+    font-size: 16px;
+}
+}
+
+@media(width<768px) {
+    .vehicle-btn{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0;
+    }
+}
+
+
+.vehicle-jumpbtn{
+    text-align: center;
+}
+
+@media(width<768px) {
+.vehicle-jumpbtn{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: flex-end;
+}
+}
+
+@media(width<768px) {
+    .vehicle-jumpbtn img{
+    width: 15px;
+    margin: 6px 9px 0 0;
+}
+}
+
+.from{
+    margin: 20px 0;
+}
+
+.p-access__root.flex {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+.p-access__place {
+    justify-content: center;
+    writing-mode: vertical-lr;
+    width: 60px;
+    height: 200px;
+    border-radius: 4vw;
+    display: flex;
+    align-items: center;
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1;
+    font-weight: 700;
+    background-color: #D4657C;
+    letter-spacing: 8px;
+}
+
+.p-access__place .eng {
+    letter-spacing: 1px;
+    writing-mode: initial;
+}
+
+.p-access__box {
+    justify-items: center;
+    width: 30%;
+    align-content: center;
+    margin-bottom: 44px;
+}
+
+.p-access__way{
+    line-height: 1.25;
+}
+
+.p-access__time {
+    font-size: 14px;
+    font-weight: 700;
+    border-bottom: 2px solid #EECCBB;
+    width: 100%;
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+.car-oita, .car-hakata, .train-oita, .train-beppu, .train-hakata{
+    margin-bottom: 50px;
+}
+
+@media(width<768px) {
+.p-access__root.flex {
+    display: flex;
+    flex-direction: column;
+}
+}
+
+@media(width<768px) {
+    .p-access__place {
+        justify-content: center;
+        writing-mode: horizontal-tb;
+        width: 100%;
+        height: 45px;
+        border-radius: 4vw;
+        display: flex;
+        align-items: center;
+        color: #ffffff;
+        font-size: 14px;
+        line-height: 1;
+        font-weight: 700;
+        background-color: #D4657C;
+        letter-spacing: 8px;
+        justify-content: flex-start;
+        padding-left: 8%;
+    }
+}
+
+@media(width<768px) {
+    .p-access__box {
+        display: flex;
+        margin-bottom: 0;
+        margin-left: 14%;
+        width: 80%;
+    }
+}
+
+@media(width<768px) {
+    .p-access__way{
+        line-height: 1.25;
+    }
+}
+
+@media(width<768px) {
+    .p-access__time {
+        font-size: 15px;
+        font-weight: 700;
+        border-left: 2px solid #EECCBB;
+        border-bottom: none;
+        text-align: left;
+        padding-bottom: 0;
+        padding: 25px 0;
+        padding-left: 9%;
+    }
+}
+
+.timetable{
+    justify-items: anchor-center;
+}
+
+.timetable-type{
+    margin: 15px 0;
+}
+
+table, tr, th, td{
+    border: solid 1px black;
+}
+
+table{
+    width: 70%;
+}
+
+.timetable tr, th, td{
+    background-color: #f6efea;
+    text-align: end;
+}
+
+.timetable th{
+    color: #ffffff;
+    background-color: #F18D33;
+    text-align: center;
+    padding: 2% 0;
+}
+
+.timetable td{
+    padding: 1% 2% 1% 0;
+}
+
+.weekdays{
+    margin-bottom: 25px;
+}
+
+.timetable-weekdays{
+    margin-bottom: 250px;
+}
+
+
+
+
+
+
+
+
+
+/* ------------------------------食事ページ------------------------------ */
+.kasou_meal{
+    background-image: url(../img/bgc.png);  
+    background-size: cover;
+    background-position: center;
+}
+
+.kasou_meal .yh1{
+    background-image: url(../img/meal_cloud_1.png);
+    background-repeat: no-repeat;
+    background-size: 25%;
+    background-position: center;
+}
+
+.kasou_meal h2{
+    font-size: 39px;
+    font-weight: 700;
+    color: #D4657C;
+    padding-top: 100px;
+    margin-bottom: 0px;
+    }
+
+.kasou_meal h4{
+    font-size: 23px;
+    font-weight: 700;
+    margin-top: 100px;
+    margin-bottom: 10px;
+}
+
+.meal-first-view{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 0 3%;
+    gap: 3%;
+}
+
+.meal-first-view img{
+    width: 95%;
+}
+
+.meal-first-view-text{
+    text-align: center;
+}
+
+.meal-box{
+    justify-items: center;
+}
+
+/* .meal-box :last-child{
+    justify-items: center;
+} */
+
+.meal-box-dinner{
+    margin-bottom: 250px;
+}
+
+.meal-box .text{
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.meal-text{
+    margin-top: 20px;
+}
+
+.meal-box .remarks{
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+@media(width<768px) {
+.meal-first-view{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0 3%;
+    gap: 3%;
+}
+}
+
+@media(width<768px) {
+.meal-first-view img{
+    width: 100%;
+    margin-bottom: 30px;
+}
+}
+
+.slider img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* slickのスライダー画像を画面サイズに合わせる */
+.slider img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 15%;
+  }
+  
+  /* slick全体の余白調整 */
+  .sliderArea {
+    max-width: 400px; /* スライダーの最大幅（好みで調整） */
+    margin: 0 auto;   /* 中央寄せ */
+    padding: 20px 0;
+  }
+  
+  /* slick のドットナビゲーション（下の●） */
+  .slick-dots {
+    bottom: -30px;
+  }
+  
+  /* 矢印の位置を調整（中央に） */
+  .slick-prev, .slick-next {
+    z-index: 10;
+  }
+  
+  .slick-prev:before, .slick-next:before {
+    color: #333; /* 矢印の色 */
+    font-size: 30px;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 石川さん */
+/* ------------------------------予約ページ------------------------------ */
+/* 基本（PC） */
+.genzaichi2 {
+  /* 画像の外側。横中央にしたいなら text-align:center; でもOK */
+  margin: 0 auto 80px;
+  text-align: center;
+}
+.genzaichi2 img {
+  /* まずは親幅にフィット */
+  max-width: 100%;
+  height: auto;
+  width: auto;        /* これで後から%で縮めやすい */
+  display: inline-block;
+}
+
+/* スマホで画像を小さく（親に対して 70%）*/
+@media (width<768px) {
+  .genzaichi2 img {
+  width: 70%;   /* or width:70%; どちらでもOK */
+    /* 中央寄せ */
+    margin: 0 auto 50px;
+    display: block;
+  }
+}
+
+
+
+
+.cth4 {
+  background-color: #D4657C;
+  width:800px;
+  min-height: 150px;  /* ← heightよりもこちらが柔軟！ */
+  padding: 40px;
+  box-sizing: border-box;
+  border-radius: 7px;
+  margin: 0 auto;
+  margin-bottom: 250px;
+}
+
+@media (width<768px) {
+  .cth4 {
+    width: 80%;
+    min-height: 400px;  /* ← こっちを変える */
+  }
+}
+
+@media(width<768px) {
+.reservation .yh1{
+padding: 0;  
+}
+}
+
+
+
+
+/* セクション見出し（細いライン＋タイトル） */
+.section-title{
+  font-family: "Zen Maru Gothic", sans-serif;
+  font-weight: 700;
+  color: #fff;
+  font-size: 23px;
+  position: relative;
+  margin: 8px 0 24px;
+  text-align: center;
+  letter-spacing: .2em;
+  font-weight: 700;
+}
+.section-title::before{
+  content:"";
+  position: absolute;
+  top: 50%;
+  left: 12px;               /* パネルの内側に合わせる */
+  right: 12px;
+  height: 2px;
+  background: rgba(255,255,255,.6);
+  transform: translateY(-50%);
+}
+.section-title > span{
+  position: relative;
+  z-index: 1;
+  background: #D4657C;      /* タイトルの下だけラインを隠す */
+  padding: 0 16px;
+}
+
+
+/* 2カラムカード */
+.room-grid{
+  display: grid;
+  grid-template-columns: repeat(2, minmax(280px, 1fr));
+  gap: 24px 36px;
+}
+@media (width<768px){
+  .room-grid{ grid-template-columns: 1fr; }
+}
+
+/* カード全体 */
+.room-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;   /* ← 左寄せ */
+  text-align: left;
+  padding: 0 16px;           /* 左右に余白 */
+}
+
+.photo-wrap {
+  position: relative;
+  display: inline-block;
+  margin: 0 auto 30px; /* ← autoで左右中央寄せ */
+}
+
+/* 見出し（左端そろえ） */
+.room-name {
+  font-family: "Zen Maru Gothic", sans-serif;
+  font-weight: 700;
+  color: #fff;
+  font-size: 18px;
+  margin: 8px 0 30px;
+  align-self: flex-start;   /* ← 左にそろえる */
+}
+
+/* テキスト（写真左端に合わせる） */
+.room-text {
+  font-family: "Zen Maru Gothic", sans-serif;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.8;
+  opacity: 0.95;
+  text-align: left;
+  margin-left: 0;            /* 左詰め */
+  margin-bottom: 40px;
+}
+
+
+/* ボタンの位置を白枠右端に合わせる */
+.reserve-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: #fff;
+    font-family: "Zen Maru Gothic", sans-serif;
+  color: #fff;
+  color: #D4657C;
+  font-weight: 700;
+  border-radius: 7px;
+  padding: 8px 16px;
+  text-decoration: none;
+  margin-top: 12px;
+  
+  /* ↓ ここがキモ！ */
+  align-self: flex-end;              /* 親要素の右端へ */
+  margin-right: calc(50% - 162px);   /* 写真幅の半分分右に寄せる補正 */
+}
+
+@media (width<768px){
+.reserve-link {
+margin-bottom: 50px;
+}
+}
+
+
+.reserve-link:hover {
+  opacity: 0.9;
+}
+
+
+.reserve-link .reserve-arrow{
+  width: 12px; height: auto;
+}
+.room-card{ display: flex; flex-direction: column; }
+.room-card .reserve-link{ align-self: flex-end; }   /* 右端に配置 */
+
+.reserve-link:hover{ background: rgba(255,255,255,.2); }
+
+/* セクション間の太い間隔（スクショの段差感） */
+.section-gap{ height: 36px; }
+
+
+/* 部屋タイプの見出しと本文の間の余白 */
+.section-title {
+  margin-bottom: 40px; /* ← 余白をここで確保（20〜60px お好みで） */
+}
+
+.room-name {
+  padding-bottom: 30px;
+}
+
+.reservation .yh1{
+padding: 0;  
+}
+
+
+/* ---------------reservation nyuuryoku--------------- */
+
+.cth5 {
+  background-color: #D4657C;
+  width:800px;
+  min-height: 150px;  /* ← heightよりもこちらが柔軟！ */
+  padding: 40px;
+  box-sizing: border-box;
+  border-radius: 7px;
+  margin: 0 auto;
+  margin-bottom: 100px;
+}
+
+@media (width<768px) {
+  .cth5 {
+    width: 80%;
+    min-height: 400px;  /* ← こっちを変える */
+  }
+}
+
+
+@media (width<768px) {
+  .panel-title {
+
+    font-size: 20px;
+  }
+}
+
+.form-grid{
+margin-right: 80px;  
+}
+
+
+@media (width<768px) 
+   {.form-grid{
+
+   margin: 0 auto;
+
+  }
+}
+
+
+:root{
+  --pink:#D4657C;
+  --white:#fff;
+}
+
+.reserve-panel{
+  max-width:1000px;
+  margin:0 auto;
+  padding:40px;
+  background:var(--pink);
+  border-radius:7px;
+  color:#fff;
+  box-sizing:border-box;
+  font-family:"Zen Maru Gothic",sans-serif
+}
+/* パネル内を中央揃えに */
+.panel-inner {
+  max-width: 760px;
+  margin: 0 auto 80px;
+  text-align: center; /* ← 全体を中央寄せに */
+}
+
+/* 見出し＋ライン */
+.panel-title{
+  position:relative; text-align:center; font-size:14px;
+  letter-spacing:.1em; margin:0 0 22px;
+  font-family:"Zen Maru Gothic",sans-serif;
+  font-weight: 700;
+  color:#fff;
+  font-size: 23px;
+  margin-bottom: 50px;
+  
+}
+
+@media (width<768px) {
+  .pill {
+
+    font-size: 18px;
+  }
+}
+
+
+/* スマホ用調整 */
+@media screen and (max-width: 768px) {
+  .panel-title {
+    font-size: 20px;          /* ← スマホで少し小さく */
+    letter-spacing: 0.03em;
+  }
+
+  .panel-title::before,
+  .panel-title::after {
+    width: 50px;              /* ← 小さい画面では線を短く */
+    left: -70px;
+    right: -70px;
+  }
+}
+
+
+
+@media (width<768px) {
+  .room-name {
+
+    font-size: 16px;
+  }
+}
+
+
+
+
+.panel-title::before{
+  content:""; position:absolute; left:12px; right:12px; top:50%;
+  height:2px; background:rgba(255,255,255,.6); transform:translateY(-50%);
+}
+.panel-title>span{ position:relative; padding:0 16px; background:var(--pink); }
+
+
+.room-head {
+  display: inline-grid;
+  grid-template-columns: 220px auto;
+  align-items: center;
+  gap: 50px;  
+  justify-content: center;
+  margin: 0 auto 50px;
+}
+
+/* 画像右のテキストを、レスポンシブ時は画像の下に並べる */
+@media (width<768px){
+  .room-head{
+    display: grid;                 /* inline-grid → grid で幅100%扱いに */
+    grid-template-columns: 1fr;    /* 1カラムに */
+    row-gap: 16px;                 /* 画像とテキストの間隔 */
+    column-gap: 0;
+    justify-items: center;         /* 中央寄せ */
+    margin: 0 auto 24px;
+  }
+
+  /* 画像ボックスを画面幅にフィット */
+  .room-photo{
+    width: min(88vw, 340px);
+    height: auto;                  /* 高さ固定している場合は外す */
+  }
+  .room-photo img{
+    width: 100%;
+    height: auto;                  /* 固定高さが必要なら object-fit: cover; を併用 */
+    display: block;
+  }
+
+  /* 右側テキスト（= 下に来る要素） */
+  .room-meta{
+    text-align: center;            /* センターに */
+    max-width: min(88vw, 360px);
+  }
+  .room-meta .pill{ margin: 0 auto 8px; display: inline-block; }
+  .room-name{ margin: 6px 0 0; text-align: center; }
+}
+
+
+
+
+.room-photo{
+  width:220px; height:180px; border-radius:7px;
+  background:rgba(255,255,255,.35);
+  display:flex; align-items:center; justify-content:center; overflow:hidden;
+}
+.room-photo img{ max-width:90%; height:auto; display:block; }
+
+/* ラベル（チェックイン / チェックアウト / 夕食 …） */
+.pill{
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: 7px;
+  background: #fff;
+  color: #D4657C;
+  font-weight: 700;
+  min-width: 210px;
+  font-size: 16px;
+  line-height: 1;          /* 余白を詰める */
+  white-space: nowrap;     /* ← 折り返し禁止！ */
+  margin-bottom: 20px;
+}
+
+/* PC（横並び） */
+.info-row {
+  display: grid;
+  grid-template-columns: max-content 1fr; /* 左:ラベル 右:本文 */
+  column-gap: 16px;
+  align-items: center;
+  margin: 10px 0;
+}
+
+
+@media (max-width: 768px) {
+
+  .reserve-panel .info-row{
+    display: grid !important;           /* gridのまま縦1列に */
+    grid-template-columns: 1fr !important;
+    row-gap: 10px;
+    justify-items: center;              /* 中央寄せにしたい場合 */
+    text-align: center;
+  }
+  .reserve-panel .info-row > *{
+    grid-column: 1 / -1;                /* 子要素(ラベル/本文)を同じ列に */
+  }
+  /* 左寄せにしたいならここだけ変更 */
+  /* .reserve-panel .info-row{ justify-items: start; text-align:left; } */
+}
+
+
+@media (max-width: 768px) {
+  .reserve-panel .info-row{
+    display: block;
+    text-align: center;        /* ← 全体中央寄せ */
+    margin-bottom: 20px;
+  }
+
+  .reserve-panel .info-row .pill{
+    display: inline-block;
+    margin-bottom: 8px;       /* ← ラベルと本文の間の余白 */
+  }
+
+  .reserve-panel .info-row .info-text{
+    display: inline-block;
+    text-align: center;       /* ← テキストの中身も中央寄せ */
+    margin: 0 auto;
+  }
+}
+
+
+.row0{
+margin-bottom: 40px;  
+}
+
+
+
+/* 宿泊日（全体を中央に） */
+.row {
+  display: flex;
+  justify-content: center; /* ← 横中央寄せ */
+  align-items: center;
+  gap: 30px;
+  margin: 20px auto 50px;
+  text-align: center;
+  width: 100%; /* ← これを追加 */
+}
+
+/* ラベル */
+.row-label {
+  font-weight: 700;
+  color: #fff;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+@media (width<768px) {
+  .row-label {
+
+    font-size: 16px;
+  }
+}
+
+
+
+
+/* カレンダー入力 */
+.input-date {
+  height: 36px;
+  padding: 0 10px;
+  border-radius: 7px;
+  border: none;
+  background: #fff;
+  color: #333;
+  font-size: 16px;
+}
+
+/* 数量グリッド（泊数・男性・女性・子供） */
+.qty-grid {
+  display: flex;
+  justify-content: center; /* ← 中央寄せここ */
+  align-items: center;
+  gap: 40px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+/* 各セル */
+.qty-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+}
+
+/* ラベル（泊数など） */
+.qty-label {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+/* 数字入力欄 */
+.input-qty {
+  width: 60px;
+  height: 38px;
+  border: none;
+  border-radius: 7px;
+  background: #fff;
+  text-align: center;
+  font-size: 16px;
+  color: #333;
+}
+/* 既存レイアウトの影響を確実に打ち消すため、やや強めに指定 */
+section.reserve-panel .row.row--center{
+  display: flex !important;         /* grid 指定を無効化 */
+  flex-direction: column;           /* 縦積み */
+  align-items: center;              /* 水平中央 */
+  gap: 12px;                        /* ラベルと入力の間 */
+  margin: 0 auto 40px;              /* ブロック自体も中央&下余白 */
+  text-align: center;               /* ラベルの文字も中央 */
+}
+
+section.reserve-panel .row.row--center .row-label{
+  width: 100%;
+  font-weight: 700;
+}
+
+section.reserve-panel .row.row--center .row-ctrl{
+  display: flex;                    /* 入力を中央へ */
+  justify-content: center;
+  width: auto;
+}
+
+section.reserve-panel .row.row--center .inline{
+  display: contents;                /* 余計な幅を持たせない（任意） */}
+
+.info-text {
+  font-size: 16px;
+  line-height: 1.7;
+  font-family: "Zen Maru Gothic", sans-serif;
+  font-weight: 700;
+  margin-left: 110px; /* ← ここで右にずらす */
+  margin-bottom: 20px;
+}
+
+/* インライン内の配置調整 */
+.inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.input-date, .input-time, .input-qty, select, input[type="number"]{
+  height:36px; padding:0 10px; border-radius:7px; border:none; outline:none;
+  background:#fff; color:#333; font-size:16px;
+}
+.btn-img{ height:36px; display:block; }
+.note{ margin:6px 0 0; font-size:12px; opacity:.85; }
+
+/* 数量グリッド（泊数・男性・女性・子供） */
+.qty-grid {
+  display: flex;                /* ← gridからflexに変更 */
+  justify-content: center;      /* ← 横方向中央寄せ */
+  align-items: flex-start;      /* ← 上揃え（中央でもOKならcenter） */
+  gap: 60px;                    /* ← 項目間の間隔（お好みで調整） */
+  margin: 30px auto 50px;       /* ← 下に余白を足す */
+  text-align: center;           /* ← テキスト中央寄せ */
+}
+
+/* 各セル（泊数・男性・女性・子供） */
+.qty-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+}
+
+/* ラベル */
+.qty-label {
+  font-weight: 700;
+}
+
+/* 入力欄 */
+.input-qty {
+  width: 64px;
+  height: 36px;
+  border: none;
+  border-radius: 7px;
+  background: #fff;
+  color: #333;
+  font-size: 16px;
+  text-align: center;
+}
+.input-qty:hover{ background:#fff; }
+.input-qty:focus{ background:#fff; box-shadow:0 0 0 2px #ffdfdf; }
+.unit{ opacity:.95; }
+
+/* 左ピル＋右テキストの2カラム列 */
+.info-grid{ margin:8px 0 10px;   column-gap: 28px;   /* ← 左右の間隔 */
+  row-gap: 30px;      /* ← ← 縦の間隔を広くする（デフォルト14px → 30px） */}
+.info-row{
+  display:grid; grid-template-columns: 130px 1fr; gap:16px; align-items:center;
+  margin-bottom: 30px;
+
+}
+.info-text{ font-size:16px; line-height:1.7; font-family: "Zen Maru Gothic", sans-serif; 
+font-weight: 700; }
+.deadline .info-row .pill{ white-space:nowrap; }
+.deadline b{ font-weight:700; margin-bottom: 70px; }
+
+.note p{
+font-size: 14px;
+font-family: "Zen Maru Gothic", sans-serif; 
+font-weight: 700;
+color: #2D2D2D;
+}
+
+
+#amount-card{
+margin-bottom: 30px;  
+}
+
+/* 金額テーブル全体のスタイル */
+#amount-card table {
+  width: 90%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  font-family: "Zen Maru Gothic", sans-serif;
+  color: #2d2d2d;
+  font-size: 16px;
+}
+
+/* 各行の線を細く上品に */
+#amount-card tr {
+  border-bottom: 2px solid #ccc;
+}
+
+#amount-card tr:last-child {
+  border-bottom: none;
+}
+
+/* 左列（項目）と右列（値） */
+#amount-card td {
+  padding: 10px 16px;
+  vertical-align: middle;
+  font-size: 16px;
+  color: #2d2d2d;
+
+}
+
+#amount-card td:first-child {
+  text-align: left;
+  font-family: "Zen Maru Gothic", sans-serif; 
+  font-weight: 700;
+  color: #2d2d2d;
+}
+
+#amount-card td:last-child {
+  text-align: right;
+  font-weight: 700;
+}
+
+/* 合計金額を目立たせる */
+#amount-card .total {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2d2d2d;
+}
+
+/* 白背景カードの装飾（影など） */
+#amount-card {
+  background: #fff;
+  border-radius: 7px;
+  padding: 20px 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+
+/* --- スマホサイズで変更 --- */
+@media screen and (width<768px) {
+  #amount-card {
+    width: 95%; /* ← 横幅を広く（背景が広がる） */
+    margin: 0 auto 30px auto;
+  }
+
+  #amount-card table {
+    width: 100%;
+    display: block; /* ← テーブルをブロック化してレイアウトを自由に */
+  }
+
+  #amount-card tr {
+    display: flex;
+    flex-direction: row; /* ← 各行を横並びに */
+    justify-content: space-between;
+    border-bottom: 1px solid #ccc;
+    padding: 8px 0;
+  }
+
+  #amount-card td {
+    border: none;
+    width: auto;
+    padding: 0 6px;
+    font-size: 14px;
+  }
+
+  #amount-card td:first-child {
+    text-align: left;
+    font-weight: 700;
+  }
+
+  #amount-card td:last-child {
+    text-align: right;
+  }
+}
+
+
+input:focus {
+  outline: none;
+  border: 2px solid #6f6f6f; /* ←黒(#000)から薄いグレー(#ccc)に変更 */
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05); /* ふんわり光を薄く */
+}
+
+.card10{
+margin-bottom: 30px;  
+}
+
+div.pay-stack::before,
+section.pay-stack::before {
+  display: none !important;
+}
+
+/* ◯とカードを包む1ブロック（例: #optCard / #optCash）を相対基準に */
+.pay-option{
+  position: relative !important;      /* ◯をこの中で中央に置くための基準 */
+  padding-left: 56px !important;      /* 左に◯の分のスペース（お好みで調整） */
+  margin-bottom: 28px;                 /* ブロック間の余白（任意） */
+}
+
+/* ◯（ラジオ）本体の置き場所 ＝ ブロックの左・上下中央に固定 */
+.pay-option .pay-radio{
+  position: absolute !important;
+  left: 16px !important;               /* 左端からの距離（お好みで） */
+  top: 50% !important;
+  transform: translateY(-50%) !important; /* ← これで“縦の真ん中”に固定 */
+  display: block !important;
+  width: 24px;                         /* 見た目サイズ */
+  height: 24px;
+  pointer-events: auto;
+}
+
+/* ラジオボタン（見た目カスタム） */
+.pay-option .pay-radio input[type="radio"]{
+  appearance: none !important;
+  width: 20px !important;
+  height: 20px !important;
+  border: 2px solid #d27b88 !important;
+  border-radius: 50% !important;
+  background: #fff !important;
+  position: relative !important;
+  display: inline-block !important;
+  vertical-align: middle !important;
+  outline: none !important;
+}
+
+/* 中のドット（チェック時の塗りつぶし） */
+.pay-option .pay-radio input[type="radio"]::before{
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;                 /* 上下左右0 → 自動で中央に */
+  margin: auto !important;
+  width: 10px !important;
+  height: 10px !important;
+  border-radius: 50% !important;
+  background: #d27b88 !important;
+  opacity: 0 !important;
+  transition: opacity .15s !important;
+}
+.pay-option .pay-radio input[type="radio"]:checked::before{
+  opacity: 1 !important;
+}
+
+/* 妨害になり得る過去の指定を握り潰し（任意） */
+.pay-radio input[type="radio"]{ top:auto !important; transform:none !important; }
+
+.pay-option{
+margin-bottom: 50px;  
+}
+
+.sukimaa{
+margin-bottom: 100px;  
+}
+
+:root{
+  --red-bg: #cf6b79;               /* 背景の赤（画像に近い色） */
+  --card-bg: rgba(255,255,255,.86); /* ルールの白箱 */
+  --text: #ffffff;                  /* 白文字 */
+  --text-dark: #222;                /* 黒文字（カード内） */
+  --container: 920px;               /* 横幅（中央の最大幅） */
+}
+
+/* セクション全体 */
+.cancel-sec{
+  background: var(--red-bg);
+  color: var(--text);
+  font-family: "Zen Maru Gothic", system-ui, -apple-system, "Hiragino Kaku Gothic ProN",
+               "Yu Gothic", "メイリオ", sans-serif;
+  text-align: center;
+  padding: clamp(56px, 7vw, 96px) 18px;
+}
+
+/* センター揃えの器 */
+.cancel-container{
+  max-width: var(--container);
+  margin: 0 auto;
+}
+
+/* タイトル */
+.cancel-title{
+  font-size: clamp(22px, 3.2vw, 30px);
+  font-weight: 700;
+  letter-spacing: .08em;
+  margin: 0 0 20px;
+  position: relative;
+}
+
+/* タイトル下の細い横線 */
+.cancel-title::after{
+  content: "";
+  display: block;
+  width: min(560px, 75%);
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(255,255,255,.65);
+  margin: 18px auto 0;
+}
+
+/* 説明文 */
+.cancel-lead{
+  margin: 22px 0 28px;
+  line-height: 1.9;
+  font-family: "Zen Maru Gothic", sans-serif; 
+  font-weight: 700;
+  font-size:16px;
+  text-align: center;
+  color: #ffffff;
+
+}
+
+/* 白いカード */
+.cancel-card {
+  display: flex;                     /* ← inline-block → flex に変更 */
+  flex-direction: column;            /* 縦方向に積む */
+  align-items: center;               /* 横方向中央揃え */
+  justify-content: center;           /* 縦方向中央揃え（高さがある時） */
+  text-align: center;                /* テキスト中央 */
+  background: var(--card-bg);
+  color: var(--text-dark);
+  border-radius: 7px;
+  padding: clamp(20px, 4vw, 28px) clamp(22px, 5vw, 40px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+  width: min(560px, 96%);
+  margin: 0 auto;                    /* セクション中央寄せ */
+}
+
+/* カード見出し */
+.cancel-card__title {
+  margin: 0 0 14px;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: "Zen Maru Gothic", sans-serif;
+  color: #2D2D2D;
+  text-align: center;                /* 念のため中央 */
+}
+
+/* 規定リスト */
+.cancel-rule {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: center;                /* リストも中央寄せ */
+  line-height: 2;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: "Zen Maru Gothic", sans-serif;
+  color: #2D2D2D;
+
+}
+
+
+/* 左の「性別」文字 */
+.gender-label {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* 右側の選択部分 */
+.gender-options {
+  display: flex;
+  gap: 50px;      
+  margin-left: 95px;         /* 男性・女性の間隔 */
+}
+
+/* ラジオボタンラベル */
+.gender-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* input は非表示に */
+.gender-option input[type="radio"] {
+  display: none;
+}
+
+/* 見た目の丸ボタン */
+.gender-option .dot {
+  width: 14px;
+  height: 14px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  display: inline-block;
+  position: relative;
+}
+
+/* チェック時の塗りつぶし */
+.gender-option input[type="radio"]:checked + .dot::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  background: #fff;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.reservation_nyuryokuu .yh1{
+padding: 0;  
+}
+
+@media (width<768px) {
+  .qty-grid {
+    flex-direction: column;   /* 横並び → 縦並び */
+    gap: 20px;                /* 各ブロックの間に余白 */
+    align-items: center;      /* 中央寄せ */
+  }
+
+  .qty-cell {
+    width: 100%;              /* 必要に応じて幅調整 */
+    max-width: 200px;         /* これでスマホでもキレイに中央 */
+  }
+
+  .input-qty {
+    width: 100%;              /* 数字入力欄も広げたい場合 */
+    max-width: 100px;
+  }
+}
+
+.brands-img img{
+width: 70%;
+}
+
+/* ---------------reservation kakunin--------------- */
+/* 確認ページのカード */
+.cth6{
+  background-color:#D4657C;
+  /* width は任意。中央寄せなら ↓ */
+  width: min(94vw, 800px);
+  margin: 0 auto 50px;
+  padding: 40px;
+  box-sizing: border-box;
+  border-radius: 7px;
+
+  /* 高さ固定はNG */
+  height: auto;        /* ← 追加（なくてもOK） */
+  min-height: 0;       /* ← 追加（保険） */
+  display: flow-root;  /* ← 中の float があっても親の高さを確保 */
+}
+
+
+@media (max-width: 768px){
+  .cth6{
+    max-width: 80%;
+  
+    /* ここでも高さは指定しない */
+    height: auto;
+
+  }
+}
+
+
+
+/* ---------------reservation yoyaku--------------- */
+.reservation-yoyaku .yh1{
+    padding: 0;
+}
+
+
+.reservation-yoyaku .cth3{
+    width: 80%;
+    max-width: 1000px;
+    height: auto;
+}
+
+@media(width<768px) {
+.reservation-yoyaku .nlkn{
+    font-size: 32px;
+}
+}
+
+.cth7{
+  background-color:#D4657C;
+  /* width は任意。中央寄せなら ↓ */
+  width: min(94vw, 800px);
+  margin: 0 auto 50px;
+  padding: 40px;
+  box-sizing: border-box;
+  border-radius: 7px;
+
+  /* 高さ固定はNG */
+  height: auto;        /* ← 追加（なくてもOK） */
+  min-height: 0;       /* ← 追加（保険） */
+  display: flow-root;  /* ← 中の float があっても親の高さを確保 */
+}
+
+
+@media (max-width: 768px){
+  .cth6{
+    max-width: 80%;
+  
+    /* ここでも高さは指定しない */
+    height: auto;
+
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* ------------------------------プライバシーポリシーページ------------------------------ */
+.bh1{
+background-image: url(../img/pp_haikei.png);  
+background-size: cover;
+background-position: center;
+
+}
+
+.yh1{
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 160px;
+}
+
+
+.pp0{
+font-size: 36px;
+font-family: "Zen Maru Gothic", sans-serif; 
+font-weight: 700;
+color: #D4657C;  
+text-align: center;
+margin-top: 100px;
+
+}
+
+
+.pp1{
+font-size: 48px;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+color: #D4657C;  
+text-align: center;
+margin-bottom: 100px;
+
+}
+
+.pp2{
+font-size: 16px;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+color: #2D2D2D;
+text-align: center; 
+margin-bottom: 50px;
+}
+
+.pp3{
+font-size: 23px;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+color: #2D2D2D;
+text-align: center; 
+margin-bottom: 50px;
+}
+
+.pp4{
+font-size: 16px;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+color: #2D2D2D;
+text-align: center; 
+margin-bottom: 30px;
+}
+
+.pp5{
+font-size: 16px;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+color: #2D2D2D;
+text-align: center; 
+margin-bottom: 250px;
+}
+
+/* ---------------contact--------------- */
+
+.genzaichi1 { 
+  width: 100%;
+  max-width: 600px;     /* 大きい画面では 600px を上限に */
+  margin: 0 auto 50px;
+}
+
+/* 画像を親幅いっぱいに：これが超重要 */
+.contact_gazou img,
+.genzaichi1 img {
+  display: block;
+  width: 100%;
+  height: auto;         /* 縦横比を維持して縮小 */
+  max-width: 100%;
+}
+
+/* メディアクエリはこう書く */
+@media (max-width: 768px) {
+  .contact_gazou { 
+    width: 70%;         /* 画面幅に合わせて小さく */
+    margin: 0 auto;
+  }
+}
+
+.ch1{
+background-image: url(../img/contact_haikei.png);  
+background-size: cover;
+background-position: center;
+}
+
+.cth1{
+background-color: #D4657C;
+width: 800px;
+height: 1020px;
+background-size: cover;
+border-radius: 7px;
+padding: 40px;
+max-width: 1200px;
+margin: 0 auto;
+margin-bottom: 50px;
+} 
+
+@media(width<768px) {
+.cth1{
+width: 80%;
+height: 1450px;
+}
+}
+
+.form-input{
+width: 100%;
+max-width:380px ;
+background: #ffffff;   
+font-size: 16px;
+margin-left: 90px;
+padding: 10px;
+border-radius: 7px;
+border: #ffffff;
+min-height: 45px; 
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;        
+color: #2D2D2D;
+
+}
+
+
+@media(width<768px) {
+.form-input{
+align-items: center;
+margin: 0 auto;
+}
+}
+
+.form-input::placeholder {
+color: #bbb;       /* ← お好みで薄いグレーに */
+opacity: 1;        /* ← 一部ブラウザで薄くなりすぎるのを防ぐ */
+}
+
+.form-input:focus {
+outline: none;          /* ← これで黒い枠を消せる！ */
+
+}
+
+textarea.form-input {
+height: 200px;         /* ← ここで縦の高さを固定！好きなpxに変更OK */
+resize: none;          /* ← これでユーザーが大きさを変えられなくなる */
+padding: 12px;
+line-height: 1.6;
+box-sizing: border-box;
+}
+
+.form-grid{
+display: grid;
+grid-template-columns: 220px 1fr;   /* ← ここが狭いと縦に割れて見える */
+column-gap: 24px;
+row-gap: 40px;
+justify-self: anchor-center;
+}
+
+@media(width<768px) {
+.form-grid{
+display:  flex;
+flex-direction: column;
+}
+}
+
+.form-label{
+display: flex;
+align-items: center;
+justify-content: left;  
+gap: 10px;                  /* 文字と必須の間 */
+white-space: nowrap;        /* ← これで「お名前」のような縦割れを防止 */
+font-size: 18px;
+color: #fff;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+
+/* 万一どこかで縦書き指定が入っていた場合の保険 */
+writing-mode: horizontal-tb;
+text-orientation: mixed;
+}
+
+.form-label[for="message"] {
+align-items: flex-start;
+padding-top: 14px;
+}
+
+@media(width<768px) {
+.form-label{
+align-items: center;
+margin: 0 auto;
+}
+}
+
+
+.badge-hissu{
+height: 20px;
+display: inline-block;
+}
+
+
+/* 右カラムにだけ置きたい要素用 */
+.col2 { grid-column: 2 / 3; }
+
+/* スクロールボックス */
+.policy-box{
+  background: #fff;
+  color: #333;
+  border-radius: 7px;
+  border: 1px solid #f0e7e6;
+  padding: 16px 18px;
+  max-height: 200px;   /* ← 縦幅を固定 */
+  overflow: auto;      /* ← はみ出したらスクロール */
+  box-sizing: border-box;
+}
+
+.policy-box p{
+  font-size: 14px;
+  font-family: "Zen Maru Gothic" , sans-serif; 
+  font-weight: 700;    
+  color: #2D2D2D;
+}
+
+.policy-box h3, .policy-box h4{
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+
+.policy-box p{ margin: 0 0 10px; font-size: 14px; line-height: 1.7; }
+
+
+
+/* 同意チェック行（右カラムいっぱいに） */
+.consent-row{
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  margin-top: 12px;
+  user-select: none;
+}
+
+/* ベースはこのままでOK（前に出した appearance:none 版） */
+.checkbox{
+  -webkit-appearance:none; appearance:none;
+  position: relative;             /* ← これを必ず入れる */
+  width:18px; height:18px;
+  background:#fff;
+  border:1px solid #ccc;
+  border-radius:4px;
+  cursor:pointer;
+  outline:none; box-shadow:none;
+}
+
+/* チェックマーク：縦長にして 右下2辺だけ描くのが一番崩れにくい */
+.checkbox::after{
+  content:"";
+  position: absolute;
+  width: 6px;                     /* ✔ の横幅 */
+  height: 10px;                   /* ✔ の縦幅（横より少し長め） */
+  border-right: 2px solid #fff;   /* 右下の2辺だけ描く */
+  border-bottom: 2px solid #fff;
+  border-top: 0; border-left: 0;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -60%) rotate(45deg) scale(0);
+  transform-origin: center;       /* 伸縮の基点を中央に */
+  transition: transform .12s ease-in-out;
+}
+
+/* チェック時ににゅっと出す */
+.checkbox:checked{
+  background:#c4575b;
+  border-color:#c4575b;
+}
+.checkbox:checked::after{
+  transform: translate(-50%, -60%) rotate(45deg) scale(1);
+}
+
+/* チェックされた時だけブランド色に */
+.checkbox:checked{
+background: #c4575b;
+border-color: #c4575b;
+}
+
+
+.checkbox:hover {
+  accent-color: #c4575b;   /* ← ホバーしたときの色 */
+}
+
+.cttx{
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+font-size: 16px;
+}
+
+.btn-box {
+  text-align: center;   /* 位置を中央揃え */
+  margin-top: 24px;
+  margin-bottom: 250px;
+  
+}
+
+
+/* ホバー時のアニメーション（薄くなる例） */
+.btn-image:hover {
+  opacity: 0.8;
+}
+
+
+/* ---------------contact kakunin--------------- */
+.cth2{
+background-color: #D4657C;
+width: 800px;
+height: 600px;
+background-size: cover;
+border-radius: 7px;
+padding: 40px;
+max-width: 1200px;
+margin: 0 auto;
+margin-bottom: 50px;
+} 
+
+@media(width<768px) {
+.cth2{
+width: 80%;
+height: 780px;
+}
+}
+
+
+
+.nlkn{
+font-size: 39px;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+color: #D4657C;  
+text-align: center;
+margin-bottom: 50px;
+}
+
+@media(width<768px) {
+.nlkn{
+font-size: 32px;
+}
+}
+
+
+.label{
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+font-size: 18px;
+color: #fff;    
+margin-bottom: 30px;
+}
+
+
+.hidari{
+text-align: left;  
+}
+
+
+
+
+
+@media (width<768px){
+.label{
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+font-size: 16px;
+color: #fff;    
+margin-bottom: 30px;
+}
+}
+
+
+@media (width<768px){
+.value{
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+font-size: 14px;
+color: #fff;    
+margin-bottom: 30px;
+}
+}
+
+@media (width<768px) {
+
+  /* 行を縦方向に中央揃え */
+  .panel .row {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* ラベル中央寄せ */
+  .panel .row .label {
+    text-align: center;
+    font-weight: 700;
+    color: #fff;
+    font-size: 16px;
+  }
+
+  /* 入力された値 */
+  .panel .row .value {
+    text-align: center;
+    color: #fff;
+    font-size: 14px;
+  }
+
+.line{
+max-width: 42%;
+}
+
+}
+
+
+
+/* ---------------contact soushin--------------- */
+.cth3{
+background-color: #D4657C;
+width: 800px;
+height: 400px;
+background-size: cover;
+border-radius: 7px;
+padding: 40px;
+max-width: 1200px;
+margin: 0 auto;
+margin-bottom: 50px;
+} 
+
+
+
+
+
+.sk1{
+font-size: 16px;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+color: #ffffff;  
+text-align: center;
+margin-bottom:50px;
+}
+
+.sk2{
+font-size: 16px;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+color: #ffffff;  
+text-align: center;
+margin-bottom:70px;
+}
+
+.sk3{
+font-size: 16px;
+font-family: "Zen Maru Gothic" , sans-serif; 
+font-weight: 700;
+color: #ffffff;  
+text-align: center;
+}
+
+@media (width<768px) {
+  /* 行を縦方向に中央揃え */
+  .sk1{
+ font-size: 14px;
+}
+}
+
+@media (width<768px) {
+  /* 行を縦方向に中央揃え */
+  .sk2{
+ font-size: 14px;
+}
+}
+
+@media (width<768px) {
+  /* 行を縦方向に中央揃え */
+  .sk3{
+ font-size: 14px;
+}
+}
+
+@media(width<768px) {
+.cth3{
+width: 80%;
+height: 460px;
+}
+}
+
+
+
+
+/* ------------------------------privacy policy------------------------------ */
+@media(width<768px) {
+.pp0{
+    font-size: 30px;
+}
+}
+
+@media(width<768px) {
+.pp1{
+    font-size: 40px;
+}
+}
+
+@media(width<768px) {
+.pp2{
+    font-size: 14px;
+}
+}
+
+@media(width<768px) {
+.pp3{
+    font-size: 19px;
+}
+}
+
+@media(width<768px) {
+.pp4{
+    font-size: 14px;
+}
+}
+
+.privacypolicy .yh1{
+padding: 0;
+}
+
+
+/* ------------------------------contact------------------------------ */
+@media(width<768px) {
+.genzaichi1{
+}
+}
+
+@media(width<768px) {
+.badge-hissu{
+}
+}
+
+
+@media(width<768px) {
+.form-label{
+    font-size: 16px;
+}
+}
+
+@media(width<768px) {
+.form-input{
+    font-size: 14px;
+}
+}
+
+@media(width<768px) {
+.contact .big-box{
+width: 85%;
+}
+}
+
+
+.contact .yh1{
+padding: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ---------------footer--------------- */
+
+.footer{
+    background-image: url(../img/footer.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.footer a{
+    text-decoration: none;
+}
+
+.footer .big-box{
+    display: flex;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin-top: 100px;
+    padding: 5%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+@media (max-width: 768px) {
+.footer .big-box{
+    display: flex;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin-top: 100px;
+    padding: 5%;
+    align-items: center;
+    justify-content: space-between;
+}
+}
+
+.hotel-info{
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .hotel-info {
+      width: 180px; /* ← 好きなサイズに変更 */
+      transform: scale(0.8); /* 全体を少し縮小する場合 */
+    }
+  
+    .hotel-info img {
+      width: 100%; /* ロゴ画像も一緒に縮小 */
+      height: auto;
+    }
+  
+    .hotel-info p {
+      font-size: 0.8rem; /* 文字を小さくする場合 */
+    }
+  }
+
+.FOOTER-LOGO{
+padding: 64% 0% 10% 3%;
+}
+
+.navbig1{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+}
+
+.navbig2{
+    width: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer .sns{
+    display: flex;
+    justify-content: center;
+    margin: 5px;
+}
+
+.hotel-address-text{
+    text-align: center;
+}
+
+.footer-btn{
+    display: flex;
+}
+
+@media(width<768px) {
+.footer-btn{
+    display: flex;
+    flex-direction: row;
+}
+}
+
+
+.footer-nav-big{
+    list-style-image: url(../img/irasuto1.png);
+    display: flex;
+    gap: 39px;
+    max-width: 95%;
+}
+
+@media(width<768px) {
+.footer-nav-big{
+    list-style-image: url(../img/irasuto1.png);
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    max-width: 95%;
+}
+}
+
+.hotel-address-text{
+    margin:24px 0px 24px 0px
+}
+
+
+.footer-nav-small{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 40px;
+}
+
+@media(width<768px) {
+.footer-nav-small{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 3%;
+}
+}
+
+/* @media screen and (max-width:767px) {
+.footer{
+
+} */
+
+.footer .big-box{
+    margin-top: 100px;
+    padding-top: 10%;
+    align-items: center;
+    justify-content: center;
+    gap: 10%;
+}
+
+.hotel-info img{
+text-align: center;
+}
+
+.FOOTER-LOGO{
+padding: 32% 0% 5% 1.5%;
+}
+
+.navbig1{
+ padding: 5% 3% 0% 2%;
+}
+.footer li{
+ font-size: 14px;
+}
+
+
+.navbig2{
+ width:100px ;
+display: flex;
+ flex-direction: row;
+ justify-content: center;
+ align-items: center;
+ margin: 15% 0% 0% 9%;
+}
+
+.footer .sns{
+    display: flex;
+    justify-content: center;
+    margin: 5px;
+}
+
+.hotel-address-text{
+    text-align: center;
+}
+
+.footer-btn{
+    display: flex;
+    align-items: center;
+}
+
+@media(width<768px) {
+.footer-btn{
+    display: flex;
+}
+}
+
+.sns img{
+    max-width: 77%;
+    margin-top: 24px;
+}
+
+.footer-nav-small{
+    list-style: none;
+    display: flex;
+    flex-direction:column ;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-nav-small .text{
+    font-size: 11px;
+}
+
+.hotel-address-text{
+    margin:15px 0px 8px 0px
+}
+
+.copyright{
+    align-items: center;
+}
+
+
+
+
+
+
+
+/* 下層　温泉 */
+
+
+.kasou-kbg{
+    background-image: url(../img/bgc.png);
+    background-repeat: no-repeat;
+    margin: auto 0;
+    background-attachment: fixed; /* 背景画像を固定 */
+    background-size: cover; /* 画面全体にフィット */
+}
+
+.k-title{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    margin-bottom: 80px;
+    text-align: center;
+}
+
+.ENT-TITLE{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    margin-bottom: 80px;
+    margin-top: 100PX;
+    text-align: center;
+    }
+
+.k-title-text{
+    position: absolute;
+    text-align: center;
+}
+
+.k-main{
+    display: flex;
+    justify-content: center;
+}
+
+.k-main img{
+    margin-right: 40px;
+}
+
+.k-main .k-text{
+    display: flex;
+    text-align: center; 
+}
+
+.k-text{
+    display: flex;
+    align-items: center;
+    line-height:30px;
+    color: #2D2D2D; 
+    font-size: 16px;
+    text-align: center; 
+}
+
+.k-1{
+    margin-right: 100px;
+}
+
+.k1-2{
+    display: flex;
+    margin-top: 100px;
+    justify-content: center;
+}
+
+.k1-2 img{
+    border-radius: 15%;
+}
+
+.k3-4 img{
+    border-radius: 15%;
+}
+
+.k1-2 h3{
+    text-align: center;
+    color: #73B355;
+    margin-bottom: 20PX;
+}
+
+.k1-2 p{
+    text-align: center;
+}
+
+.k3-4 p{
+    text-align: center;
+}
+
+.k3-4{
+    display: flex;
+    margin-top: 100px;
+    justify-content: center;
+    margin-bottom: 250px;
+}
+
+.k3-4 h3{
+    text-align: center;
+    color: #73B355;
+    margin-bottom: 20PX;
+}
+
+.k5-6{
+    display: flex;
+    margin-top: 40px;
+    justify-content: center;
+}
+
+.k-title h2{
+    font-size: 23px;
+    color: #73B355;
+}
+
+.ktext-bg{
+    background-color: #ffffff;
+    border-radius: 11%;
+    padding: 6%;
+    margin:40px 50px 0px 50px;
+    background-size: 50%;
+}
+
+.ENTtext-bg{
+    background-color: #ffffff;
+    border-radius: 11%;
+    padding: 2%;
+    margin:0 auto;
+    margin-top: 40PX;
+    max-width: 65%;
+    text-align: center;
+    margin-bottom: 250px;   
+}
+
+
+.ENTtext-bg H3{
+    text-align: center;
+    color: #73B355;
+    margin-bottom: 20PX;
+} 
+
+.ENTtext-bg P{
+    text-align: center;
+} 
+
+@media screen and (max-width:767px) {
+.k-title img{
+    width: 32%;
+}
+.k-title{
+    margin:20px 0px 20px 0px
+}
+
+.k-main{
+    display: inline;
+    border: 1px solid rgb(32, 22, 9);
+}
+    
+.k-main img{
+    width:65% ;
+}
+
+.k-text{
+    font-size: 14px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.k-1{
+    margin:0px 10px 0px 10px   
+}
+
+.k1-2{
+    display: flex;
+    margin-top: 100px;
+    justify-content: center;
+}
+
+.k1-2 img{
+    border-radius: 15%;
+    width: 88%;
+}
+
+.k3-4 img{
+    border-radius: 15%;
+    max-width: 88%;
+}
+
+.k1-2 h3{
+    text-align: center;
+    color: #73B355;
+    margin-bottom: 15PX;
+}
+
+
+.k3-4{
+    margin-top: 50px;
+}
+
+.k3-4 h3{
+    text-align: center;
+    color: #73B355;
+    margin-bottom: 20PX;
+}
+
+.k5-6{
+    margin-top: 25px;
+    justify-content: center;
+}
+
+.k-title h2{
+    font-size: 23px;
+    color: #73B355;
+}
+
+.ktext-bg{
+    background-color: #ffffff;
+    border-radius: 8%;
+    padding: 6%;
+    margin:20px 25px 0px 25px;
+    background-size: 80%;
+}
+
+.ktext-bg p{
+    font-size: 14px;
+}
+
+.ENT-TITLE img{
+    width: 32%;
+}
+
+.Ent-img{
+    max-width: 80%;
+    justify-content: center;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* ------------------------------ichibanshita------------------------------ */
+
+
+
+/* ===== 見出し：1行固定＋左右に線 ===== */
+.panel-title{
+  display: flex;                /* ← flexで両側線を自動伸縮 */
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 0 auto 40px;
+  width: 100%;
+}
+
+/* 見出しテキストは必ず1行で */
+.panel-title > span{
+  white-space: nowrap !important;     /* ← 改行させない */
+  font-weight: 700;
+  font-size: clamp(18px, 3.2vw, 22px); /* ← 画面に合わせて縮む */
+  letter-spacing: .03em;
+  line-height: 1;
+}
+
+/* 左右の線（過去のabsolute指定を打ち消してフレックス化） */
+.panel-title::before,
+.panel-title::after{
+  content: "";
+  position: static !important;        /* ← absoluteを無効化 */
+  transform: none !important;
+  height: 2px;
+  background: rgba(255,255,255,.6);
+  flex: 1 1 48px;                      /* ← 自動で伸縮・最小48px */
+}
+
+
+
+
+/* 各ラベルをインラインフレックス化して中央寄せ */
+.gender-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+/* スマホ時（より自然な配置） */
+@media (max-width: 768px) {
+  .mannnaka, .gender-options {
+    flex-direction: row;     /* 横並びを維持 */
+    gap: 24px;
+    justify-content: center;
+  }
+}
+
+/* 性別ラジオボタンを中央揃えに */
+.mannnaka, /* 外側のラッパー */
+.gender-options {
+  display: flex;
+  justify-content: center;   /* ← 横方向の中央揃え */
+  align-items: center;
+  gap: 28px;                 /* 男性・女性の間の余白 */
+  text-align: center;
+  margin: 0 auto;
+}
+
+/* 各ラベルをインラインフレックス化して中央寄せ */
+.gender-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+/* スマホ時（より自然な配置） */
+@media (max-width: 768px) {
+  .mannnaka, .gender-options {
+    flex-direction: row;     /* 横並びを維持 */
+    gap: 24px;
+    justify-content: center;
+  }
+}
+
+
+/* 金額カード：スマホ時の左右ズレ解消（2列グリッド化） */
+@media (max-width: 768px){
+  #amount-card{
+    width: min(50vw, 680px);
+    margin: 0 auto 30px;
+    padding: 16px;                 /* 左右対称の内側余白 */
+    box-sizing: border-box;
+  }
+  #amount-card table{
+    width: 100%;
+    border-collapse: collapse;     /* 余計な空き削除 */
+    border-spacing: 0;
+  }
+  /* 行＝2列グリッド（左1fr / 右auto）に固定 */
+  #amount-card tr{
+    display: grid !important;
+    grid-template-columns: 1fr auto;
+    column-gap: 12px;
+    align-items: center;
+    border-bottom: 1px solid #e5e5e5;
+    padding: 10px 0;
+  }
+  #amount-card tr:last-child{ border-bottom: none; }
+
+  #amount-card td{
+    padding: 0;                    /* 横の余白で右だけ空くのを防ぐ */
+    font-size: 14px;
+  }
+  #amount-card td:first-child{ justify-self: start; font-weight: 600; }
+  #amount-card td:last-child{  justify-self: end;   text-align: right; }
+
+  /* もし以前の指定が残っていたら打ち消し */
+  #amount-card table{ display: table !important; }
+  #amount-card tr{ justify-content: initial !important; }
+  #amount-card td:last-child{ margin-left: 0 !important; }
+}
+
+/* 基本ボタン（現在のピンクに近い色味） */
+.reserve-link{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 7px;
+  background: #ffffff;           /* 通常 */
+  border: 2px solid #e97f95;
+  color: #D4657C;
+  text-decoration: none;
+  transition: background-color .2s ease, border-color .2s ease,
+              box-shadow .2s ease, transform .06s ease;
+}
+
+/* ホバー：少し明るく（派手すぎない） */
+.reserve-link:hover{
+  background: #e97f95;           /* ← 明るめ */
+  border-color: #f3a4b2;
+  color: #ffffff;
+}
+
+/* クリック時の軽い沈み込み */
+.reserve-link:active{ transform: translateY(1px); }
+
+/* キーボード操作の視認性（不要なら削除OK） */
+.reserve-link:focus-visible{
+  outline: 2px solid rgba(255,255,255,.9);
+  outline-offset: 2px;
+}
+
+/* ボタン内の矢印画像を少しだけ明るく */
+.reserve-link .reserve-arrow{ transition: filter .2s ease; }
+.reserve-link:hover .reserve-arrow{ filter: brightness(0.9) contrast(0.9); }
+
+/* “画像だけのボタン”の場合（img を直に明るくしたいとき） */
+.btn-image:hover img{ filter: brightness(0.9) contrast(0.9); }
+
+
+/* 画像ボタンのホバーで明るく */
+.btn-image img{
+/* 画像ボタンのホバーで明るく */
+.btn-image img{
+  transition: filter .2s ease, transform .06s ease;
+}
+.btn-image:hover img{
+  filter: brightness(0.9) saturate(0.9) contrast(0.9); /* ← 明るめ */
+}
+
+/* クリック感（任意） */
+.btn-image:active img{ transform: translateY(1px); }
+}
+.btn-image:hover img{
+  filter: brightness(1.0) saturate(1.0) contrast(1.0); /* ← 明るめ */
+}
+
+/* クリック感（任意） */
+.btn-image:active img{ transform: translateY(1px); }
+
+/* 入力系のフォーカス枠を消す（テキスト/メール/電話/数値/テキストエリア/セレクト） */
+.form-input,
+input[type="text"], input[type="email"], input[type="tel"],
+input[type="number"], input[type="password"], textarea, select{
+  outline: none !important;
+  box-shadow: none !important;     /* Chrome/Edge/Safari の青い発光を無効化 */
+  border: 2px solid #eee;          /* 常時この枠色に固定（任意） */
+  border-radius: 10px;
+}
+
+/* フォーカス時も色・発光を変えない */
+.form-input:focus,
+input[type="text"]:focus, input[type="email"]:focus, input[type="tel"]:focus,
+input[type="number"]:focus, input[type="password"]:focus, textarea:focus, select:focus{
+  outline: none !important;
+  box-shadow: none !important;
+  border-color: #eee !important;   /* 変化させない */
+}
+
+/* Firefox固有の内側枠対策 */
+input::-moz-focus-inner, button::-moz-focus-inner{ border:0; }
+
+/* 親要素で :focus-within を使っている場合の発光も無効化（あれば） */
+.form-grid:focus-within{ box-shadow: none !important; background: inherit !important; }
+
+/* モバイルのタップ時ハイライトも消す（任意） */
+input, textarea, select, button{ -webkit-tap-highlight-color: transparent; }
+
+
